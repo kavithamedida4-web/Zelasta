@@ -28,10 +28,10 @@ export default function ClinicWaySection() {
             THE ZELASTA WAY
           </p>
 
-          <h2 className="font-serif text-[32px] sm:text-[42px] leading-[1.16] text-[#331A28] font-normal">
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
             Discover The Gateway To Extraordinary
             <br className="hidden sm:block" /> Beauty At{" "}
-            <span className="italic text-[#5B2340]">Zelasta</span>
+            <span className="text-[#5B2340]">Zelasta</span>
           </h2>
 
           {/* Delicate Botanical Divider */}

@@ -55,7 +55,7 @@ export default function HowItWorksSection() {
             THE ZELASTA PROCESS
           </p>
           <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
-            How It <span className="italic text-[#5B2340]">Works</span>
+            How It <span className="text-[#5B2340]">Works</span>
           </h2>
           <p className="mt-3 text-[13.5px] sm:text-[14px] text-[#6A5760] leading-relaxed">
             Three simple steps from your initial consultation at Tolichowki to

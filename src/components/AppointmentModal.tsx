@@ -2,6 +2,10 @@
 
 import { useEffect, useState } from "react";
 import { treatments } from "@/data/treatments";
+import {
+  buildClinicWhatsAppUrl,
+  redirectToClinicWhatsApp,
+} from "@/lib/whatsapp";
 
 interface AppointmentModalProps {
   open: boolean;
@@ -13,6 +17,7 @@ export default function AppointmentModal({
   onClose,
 }: AppointmentModalProps) {
   const [visitMode, setVisitMode] = useState<"clinic" | "video">("clinic");
+  const [serviceArea, setServiceArea] = useState<"skin" | "hair">("skin");
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [treatment, setTreatment] = useState("");
@@ -34,11 +39,42 @@ export default function AppointmentModal({
 
   if (!open) return null;
 
+  const filteredTreatments = treatments.filter((t) =>
+    serviceArea === "hair" ? t.category === "Hair" : t.category === "Skin"
+  );
+
+  const handleAreaChange = (area: "skin" | "hair") => {
+    setServiceArea(area);
+    setTreatment("");
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!name.trim() || !phone.trim() || !treatment) return;
+    redirectToClinicWhatsApp({
+      visitMode,
+      name,
+      phone,
+      treatment,
+      preferredDay,
+      serviceArea,
+      notes,
+    });
     setSubmitted(true);
   };
+
+  const whatsappUrl =
+    submitted && name.trim() && phone.trim() && treatment
+      ? buildClinicWhatsAppUrl({
+          visitMode,
+          name,
+          phone,
+          treatment,
+          preferredDay,
+          serviceArea,
+          notes,
+        })
+      : "";
 
   const resetAndClose = () => {
     setSubmitted(false);
@@ -214,13 +250,25 @@ export default function AppointmentModal({
                 ({visitMode === "clinic" ? "In-Clinic" : "Video"}) slot for{" "}
                 {preferredDay}.
               </p>
-              <button
-                type="button"
-                onClick={resetAndClose}
-                className="mt-5 inline-flex items-center justify-center bg-[#5B2340] hover:bg-[#491b33] text-white text-[11px] tracking-[0.12em] uppercase font-semibold px-7 py-2.5 rounded-full cursor-pointer"
-              >
-                Done
-              </button>
+              <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+                {whatsappUrl && (
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center bg-[#25D366] hover:bg-[#1EBE5D] text-white text-[11px] tracking-[0.1em] uppercase font-semibold px-6 py-2.5 rounded-full transition-colors"
+                  >
+                    Open WhatsApp
+                  </a>
+                )}
+                <button
+                  type="button"
+                  onClick={resetAndClose}
+                  className="inline-flex items-center justify-center bg-[#5B2340] hover:bg-[#491b33] text-white text-[11px] tracking-[0.12em] uppercase font-semibold px-7 py-2.5 rounded-full cursor-pointer"
+                >
+                  Done
+                </button>
+              </div>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="mt-5 space-y-3.5">
@@ -248,6 +296,37 @@ export default function AppointmentModal({
                   />
                 </div>
 
+                {/* Two Buttons: Skin Care vs Hair Care */}
+                <div>
+                  <p className="text-[11px] tracking-[0.1em] uppercase text-[#6A5760] font-semibold mb-1.5">
+                    Select Clinic Department
+                  </p>
+                  <div className="grid grid-cols-2 rounded-full bg-[#EDE0E2] p-1">
+                    <button
+                      type="button"
+                      onClick={() => handleAreaChange("skin")}
+                      className={`py-2 rounded-full text-[12px] font-medium transition-all cursor-pointer ${
+                        serviceArea === "skin"
+                          ? "bg-[#5B2340] text-white shadow-sm"
+                          : "text-[#5C4A53] hover:text-[#331A28]"
+                      }`}
+                    >
+                      Skin Care
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleAreaChange("hair")}
+                      className={`py-2 rounded-full text-[12px] font-medium transition-all cursor-pointer ${
+                        serviceArea === "hair"
+                          ? "bg-[#5B2340] text-white shadow-sm"
+                          : "text-[#5C4A53] hover:text-[#331A28]"
+                      }`}
+                    >
+                      Hair Care
+                    </button>
+                  </div>
+                </div>
+
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <select
                     required
@@ -255,10 +334,14 @@ export default function AppointmentModal({
                     onChange={(e) => setTreatment(e.target.value)}
                     className="w-full rounded-lg border border-[#E8DCDD] focus:border-[#5B2340] px-3 py-2.5 text-[13px] text-[#331A28] outline-none bg-white"
                   >
-                    <option value="">Treatment*</option>
-                    {treatments.map((t) => (
+                    <option value="" disabled>
+                      {serviceArea === "hair"
+                        ? "Select Hair Treatment"
+                        : "Select Skin Treatment"}
+                    </option>
+                    {filteredTreatments.map((t) => (
                       <option key={t.slug} value={t.name}>
-                        {t.name} ({t.category})
+                        {t.name}
                       </option>
                     ))}
                   </select>

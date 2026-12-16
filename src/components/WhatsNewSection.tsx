@@ -54,9 +54,9 @@ export default function WhatsNewSection() {
           <p className="text-[11px] tracking-[0.22em] uppercase text-[#7A636E] font-medium mb-2">
             OFFERS &bull; SEASONAL &bull; TRENDING &bull; NEW LAUNCHES
           </p>
-          <h2 className="font-serif text-[34px] sm:text-[42px] leading-[1.15] text-[#331A28] font-normal">
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
             What&rsquo;s new at{" "}
-            <span className="italic text-[#5B2340]">Zelasta</span>
+            <span className="text-[#5B2340]">Zelasta</span>
           </h2>
 
           {/* Filter Pills */}
@@ -91,13 +91,13 @@ export default function WhatsNewSection() {
                   <p className="text-[10px] tracking-[0.2em] uppercase text-[#7A636E] font-semibold">
                     LIMITED PERIOD OFFER
                   </p>
-                  <p className="font-serif italic text-[17px] text-[#7D3C5C] mt-1">
-                    flat
+                  <p className="font-serif text-[17px] text-[#7D3C5C] mt-1">
+                    up to
                   </p>
 
                   <div className="mt-1 flex items-baseline gap-1.5 leading-none">
                     <span className="font-serif text-[64px] sm:text-[72px] text-[#7D3C5C] font-normal tracking-tight">
-                      40%
+                      30%
                     </span>
                     <span className="font-serif text-[26px] text-[#331A28] font-medium">
                       OFF
@@ -105,12 +105,12 @@ export default function WhatsNewSection() {
                   </div>
 
                   <h3 className="mt-4 font-serif text-[20px] leading-[1.2] tracking-[0.02em] uppercase text-[#331A28] font-medium">
-                    ALL SERVICES
+                    30% OFF SKIN CARE
                     <br />
-                    VALID FOR ANY SERVICE
+                    20% OFF HAIR CARE
                   </h3>
                   <p className="mt-1.5 text-[10px] tracking-[0.16em] uppercase text-[#7D3C5C] font-semibold">
-                    HYDRAFACIAL &bull; PEELS &bull; CARBON LASER
+                    SKIN &bull; LASER &bull; HAIR TREATMENTS
                   </p>
                 </div>
 
@@ -157,7 +157,7 @@ export default function WhatsNewSection() {
                   <p className="text-[9px] tracking-[0.2em] uppercase text-[#7A636E] font-semibold">
                     HAIR CLINIC SPECIAL
                   </p>
-                  <p className="mt-1 font-serif italic text-[13px] leading-snug text-[#7D3C5C]">
+                  <p className="mt-1 font-serif text-[13px] leading-snug text-[#7D3C5C]">
                     GFC, Exosomes &amp; QR678.
                   </p>
 
@@ -198,7 +198,7 @@ export default function WhatsNewSection() {
                   <h3 className="mt-2 font-serif text-[24px] sm:text-[26px] leading-[1.15] text-white font-medium tracking-wide">
                     FREE CONSULTATION
                   </h3>
-                  <p className="font-serif italic text-[17px] text-[#F2C7D0] mt-0.5">
+                  <p className="font-serif text-[17px] text-[#F2C7D0] mt-0.5">
                     with Dr. M.M.A. Siddiqui
                   </p>
                 </div>

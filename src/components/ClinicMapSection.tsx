@@ -13,7 +13,7 @@ export default function ClinicMapSection() {
                 VISIT OUR CLINIC
               </p>
               <h2 className="font-serif text-[30px] sm:text-[34px] leading-tight text-[#331A28] font-normal">
-                Find <span className="italic text-[#5B2340]">Zelasta</span> in
+                Find <span className="text-[#5B2340]">Zelasta</span> in
                 Hyderabad
               </h2>
 

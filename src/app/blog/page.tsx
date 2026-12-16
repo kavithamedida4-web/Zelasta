@@ -32,7 +32,7 @@ export default function BlogPage() {
             </p>
             <h1 className="font-serif text-[38px] sm:text-[50px] leading-[1.1] font-normal">
               The Zelasta{" "}
-              <span className="italic text-[#F2C7D0]">Journal</span>
+              <span className="text-[#F2C7D0]">Journal</span>
             </h1>
             <p className="mt-3 text-[14px] sm:text-[15px] text-white/80 max-w-2xl leading-relaxed">
               Honest guides on skin &amp; hair treatments, recovery, and

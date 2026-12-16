@@ -66,7 +66,7 @@ export default function DoctorsSection() {
           </p>
           <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
             Meet The Masters Of{" "}
-            <span className="italic text-[#5B2340]">Aesthetics</span>
+            <span className="text-[#5B2340]">Aesthetics</span>
           </h2>
 
           {/* Delicate Botanical Divider */}

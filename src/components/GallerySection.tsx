@@ -65,7 +65,7 @@ export default function GallerySection() {
     if (isPaused) return;
     const timer = setInterval(() => {
       setActiveIndex((prev) => (prev + 1) % total);
-    }, 2000);
+    }, 1000);
     return () => clearInterval(timer);
   }, [isPaused, total]);
 
@@ -85,6 +85,7 @@ export default function GallerySection() {
       className="w-full bg-white py-16 sm:py-20 border-t border-[#E8DCDD] overflow-hidden"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
+      onTouchEnd={() => setIsPaused(false)}
     >
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Centered Header */}
@@ -93,7 +94,7 @@ export default function GallerySection() {
             CLINIC GALLERY
           </span>
           <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
-            Inside <span className="italic text-[#5B2340]">Zelasta</span>
+            Inside <span className="text-[#5B2340]">Zelasta</span>
           </h2>
           <p className="mt-3 text-[13.5px] sm:text-[14px] text-[#6A5760] leading-relaxed">
             A glimpse into our doctor-led Skin, Hair &amp; Laser care suites for

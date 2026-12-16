@@ -13,7 +13,7 @@ const reviews: ReviewItem[] = [
   {
     id: "ananya",
     quote:
-      "My hair thinning slowed down within just three GFC & QR678 sessions at Zelasta. Dr. Siddiqui explained every step clearly, and my scalp feels healthier and fuller than it has in years.",
+      "My hair thinning slowed down within just three GFC & QR678 sessions at Zelasta. Dr. Siddiqui explained every step clearly, and my hair feels healthier and fuller than it has in years.",
     name: "Ananya R.",
     treatment: "GFC & QR678 Hair Therapy",
   },
@@ -27,28 +27,28 @@ const reviews: ReviewItem[] = [
   {
     id: "priya",
     quote:
-      "The Hydrafacial and IV Gluta Drip gave my skin an instant, calm glow right before my sister’s wedding. Hygienic clinic in Tolichowki and genuinely doctor-led care.",
+      "The Hydrafacial and IV Gluta Drip gave my skin an instant, natural glow right before my sister’s wedding. It is a very hygienic clinic in Tolichowki with genuinely doctor-led care.",
     name: "Priya S.",
     treatment: "Hydrafacial & Glow",
   },
   {
     id: "rohan",
     quote:
-      "Visited Dr. M.M.A. Siddiqui for hair fall and anti-dandruff care. With 30+ years of experience, his diagnosis was spot on and my hair density improved steadily.",
+      "I visited Dr. M.M.A. Siddiqui for hair fall and anti-dandruff care. With 30+ years of experience, his diagnosis was spot-on and my hair density has improved steadily.",
     name: "Rohan V.",
     treatment: "Hair Clinic Protocol",
   },
   {
     id: "kavya",
     quote:
-      "Fractional CO2 Laser for my old acne scars was the best decision. The doctor tailored the settings to my sensitive skin, and my texture is noticeably smoother.",
+      "Choosing Fractional CO2 Laser for my old acne scars was the best decision. Dr. Siddiqui tailored the settings for my sensitive skin, and my skin texture is noticeably smoother.",
     name: "Kavya M.",
     treatment: "Acne & Scar Revision",
   },
   {
     id: "divya",
     quote:
-      "Booked a free Tuesday consultation at Zelasta and felt completely comfortable. Honest advice for both skin and hair care with transparent pricing.",
+      "I booked a free Tuesday consultation at Zelasta and felt completely at ease. They offer honest advice for both skin and hair care with transparent pricing.",
     name: "Divya N.",
     treatment: "Skin & Hair Consultation",
   },
@@ -101,7 +101,7 @@ function ReviewCard({
         </div>
 
         {/* Quote */}
-        <p className="text-[13.5px] italic leading-[1.7] text-[#4A3842]">
+        <p className="text-[13.5px] leading-[1.7] text-[#4A3842]">
           &ldquo;{review.quote}&rdquo;
         </p>
       </div>
@@ -146,7 +146,7 @@ export default function ReviewsSection() {
 
           <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
             What Our Clients{" "}
-            <span className="italic text-[#5B2340]">Say</span>
+            <span className="text-[#5B2340]">Say</span>
           </h2>
 
           <p className="mt-3 text-[13.5px] sm:text-[14px] text-[#6A5760] leading-relaxed max-w-xl mx-auto">

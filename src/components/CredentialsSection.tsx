@@ -69,8 +69,9 @@ const credentials = [
         strokeLinejoin="round"
       >
         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-        <path d="M14 2v6h6" />
-        <path d="M16 13H8M16 17H8M10 9H8" />
+        <polyline points="14 2 14 8 20 8" />
+        <line x1="16" y1="13" x2="8" y2="13" />
+        <line x1="16" y1="17" x2="8" y2="17" />
       </svg>
     ),
   },
@@ -115,33 +116,43 @@ const credentials = [
 
 export default function CredentialsSection() {
   return (
-    <section className="w-full bg-white py-16 sm:py-20 border-t border-[#E8DCDD]">
+    <section className="w-full bg-[#FAF3F2] py-16 sm:py-24 border-t border-[#E8DCDD]">
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
-        <div className="mb-10">
-          <p className="text-[11px] tracking-[0.22em] uppercase text-[#7A636E] font-medium mb-2">
-            CREDENTIALS
-          </p>
-          <h2 className="font-serif text-[32px] sm:text-[40px] leading-[1.15] text-[#331A28] font-normal">
+        <div className="text-center max-w-2xl mx-auto mb-12">
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <span className="w-12 h-[1px] bg-[#E8DCDD]" />
+            <span className="inline-block px-4 py-1.5 rounded-full bg-[#EFE1E4] text-[#5B2340] text-[10.5px] tracking-[0.16em] uppercase font-semibold">
+              OUR COMMITMENT
+            </span>
+            <span className="w-12 h-[1px] bg-[#E8DCDD]" />
+          </div>
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
             Why clients trust{" "}
-            <span className="italic text-[#5B2340]">Zelasta</span>
+            <span className="text-[#5B2340]">Zelasta</span>
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 items-stretch">
           {credentials.map((item) => (
             <div
               key={item.title}
-              className="rounded-xl bg-[#FAF3F2] border border-[#E8DCDD] p-5 sm:p-6 text-center flex flex-col items-center"
+              className="group rounded-2xl bg-white border border-[#E8DCDD] hover:border-[#C9A8AF] p-5 text-center flex flex-col items-center justify-between shadow-[0_8px_24px_rgba(51,26,40,0.05)] hover:shadow-[0_12px_28px_rgba(51,26,40,0.09)] transition-all duration-300"
             >
-              <span className="w-11 h-11 rounded-full bg-[#EFE1E4] text-[#5B2340] flex items-center justify-center mb-4">
-                {item.icon}
-              </span>
-              <h3 className="text-[13px] font-semibold text-[#331A28] leading-snug">
-                {item.title}
-              </h3>
-              <p className="mt-2 text-[12px] leading-relaxed text-[#6A5760]">
-                {item.description}
-              </p>
+              <div className="flex flex-col items-center">
+                <span className="w-12 h-12 rounded-full bg-[#EFE1E4] text-[#5B2340] group-hover:bg-[#5B2340] group-hover:text-white flex items-center justify-center mb-4 transition-colors duration-300">
+                  {item.icon}
+                </span>
+                <h3 className="text-[13.5px] font-semibold text-[#331A28] leading-snug min-h-[36px] flex items-center justify-center">
+                  {item.title}
+                </h3>
+                <p className="mt-2 text-[12px] leading-relaxed text-[#6A5760]">
+                  {item.description}
+                </p>
+              </div>
+              <span
+                aria-hidden="true"
+                className="mt-5 w-8 h-[1.5px] bg-[#7D3C5C]/60"
+              />
             </div>
           ))}
         </div>

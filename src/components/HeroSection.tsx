@@ -132,7 +132,7 @@ export default function HeroSection() {
         <div className="max-w-[58%] sm:max-w-[500px]">
           <h1 className="font-serif text-[30px] sm:text-[48px] lg:text-[58px] leading-[1.08] tracking-[-0.015em] text-[#2A111F] font-semibold">
             {currentSlide.titleTop}
-            <span className="block italic text-[#5B2340] mt-1 font-medium">
+            <span className="block text-[#5B2340] mt-1 font-medium">
               {currentSlide.titleHighlight}
             </span>
           </h1>

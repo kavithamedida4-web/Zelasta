@@ -27,7 +27,7 @@ export default function BlogSection() {
         {/* Centered Header */}
         <div className="text-center max-w-xl mx-auto mb-12">
           <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
-            News &amp; <span className="italic text-[#5B2340]">Blogs</span>
+            News &amp; <span className="text-[#5B2340]">Blogs</span>
           </h2>
 
           {/* Delicate Botanical Divider */}

@@ -4,8 +4,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import ReviewsSection from "@/components/ReviewsSection";
-import CredentialsSection from "@/components/CredentialsSection";
 import ContactSection from "@/components/ContactSection";
 import TreatmentDetailBody from "@/components/TreatmentDetailBody";
 import { getTreatmentBySlug, treatments } from "@/data/treatments";
@@ -183,12 +181,6 @@ async function TreatmentDetailContent({
 
       {/* Full Aligned 2-Column Service Detail Body */}
       <TreatmentDetailBody treatment={treatment} />
-
-      {/* Client Reviews Section */}
-      <ReviewsSection />
-
-      {/* Credentials / Why Clients Trust Zelasta */}
-      <CredentialsSection />
 
       {/* Private Consultation & Clinic Map Side-by-Side */}
       <ContactSection treatmentName={treatment.name} />

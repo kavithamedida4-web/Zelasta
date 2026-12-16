@@ -16,7 +16,7 @@ const faqs: FaqItem[] = [
   {
     question: "When is the Free Consultation available?",
     answer:
-      "We offer a Free Consultation at our Tolichowki, Hyderabad clinic (including Free Consultations every Tuesday). You can also avail 40% OFF on all services as a Limited Period Offer, valid for any service.",
+      "We offer a Free Consultation at our Tolichowki, Hyderabad clinic (including Free Consultations every Tuesday). You can also avail 30% OFF on Skin services and 20% OFF on Hair services as a Limited Period Offer.",
   },
   {
     question: "What Hair & Skin treatments do you offer?",
@@ -55,7 +55,7 @@ export default function FaqSection() {
             FREQUENTLY ASKED QUESTIONS
           </span>
           <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
-            Common <span className="italic text-[#5B2340]">Questions</span>
+            Common <span className="text-[#5B2340]">Questions</span>
           </h2>
           <p className="mt-3 text-[13.5px] sm:text-[14px] text-[#6A5760] leading-relaxed">
             Clear answers about consultations, treatments, and visiting Zelasta

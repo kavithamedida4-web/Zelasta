@@ -17,3 +17,27 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
 }
+
+.zelasta-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #7d3c5c #efe1e4;
+}
+
+.zelasta-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 4px;
+}
+
+.zelasta-scrollbar::-webkit-scrollbar-track {
+  background: #efe1e4;
+  border-radius: 9999px;
+}
+
+.zelasta-scrollbar::-webkit-scrollbar-thumb {
+  background: #7d3c5c;
+  border-radius: 9999px;
+}
+
+.zelasta-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #5b2340;
+}

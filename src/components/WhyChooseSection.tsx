@@ -7,7 +7,7 @@ const highlights = [
   "GFC, Exosomes, QR678 & Hair Transplant",
   "Hydrafacial, HIFU, CO2 & Carbon Laser",
   "Every Tuesday Free Consultation",
-  "40% OFF All Services (Limited Period Offer)",
+  "30% OFF Skin & 20% OFF Hair Services (Limited Offer)",
 ];
 
 export default function WhyChooseSection() {
@@ -78,9 +78,9 @@ export default function WhyChooseSection() {
               THE ZELASTA STANDARD
             </p>
 
-            <h2 className="font-serif text-[34px] sm:text-[42px] leading-[1.15] text-[#331A28] font-normal">
+            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
               Why choose{" "}
-              <span className="italic text-[#5B2340]">Zelasta</span>
+              <span className="text-[#5B2340]">Zelasta</span>
             </h2>
 
             <p className="mt-3 text-[14px] text-[#6A5760] leading-relaxed max-w-lg">

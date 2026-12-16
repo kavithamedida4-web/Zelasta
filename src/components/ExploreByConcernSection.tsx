@@ -130,8 +130,8 @@ export default function ExploreByConcernSection() {
       <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Centered Header */}
         <div className="text-center max-w-xl mx-auto mb-12 sm:mb-14">
-          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.12] text-[#331A28] font-normal">
-            Explore by <span className="italic text-[#5B2340]">concern</span>
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+            Explore by <span className="text-[#5B2340]">concern</span>
           </h2>
 
           {/* Delicate Botanical Divider */}

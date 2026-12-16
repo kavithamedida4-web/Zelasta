@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const skinServices = [
@@ -30,19 +31,28 @@ export default function Footer() {
   return (
     <footer
       id="book"
-      className="w-full bg-[#3B182B] text-white pt-14 pb-8 border-t border-[#5B2340]"
+      className="w-full bg-[#3B182B] text-white pt-14 pb-20 sm:pb-10 border-t border-[#5B2340]"
     >
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/15">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 pb-12 border-b border-white/15">
           {/* Brand & Doctor Info */}
-          <div className="lg:col-span-4">
-            <div className="flex flex-col leading-none">
-              <span className="font-serif text-[32px] text-white font-normal">
-                Zelasta
-              </span>
-              <span className="text-[10px] tracking-[0.26em] text-[#E6C8D0] uppercase mt-1 font-medium">
-                SKIN &amp; HAIR CLINIC
-              </span>
+          <div className="lg:col-span-3">
+            <div className="flex items-center gap-3">
+              <Image
+                src="/images/zelasta-logo.png"
+                alt="Zelasta Skin & Hair Clinic Logo"
+                width={46}
+                height={54}
+                className="h-12 w-auto object-contain shrink-0"
+              />
+              <div className="flex flex-col leading-none">
+                <span className="font-serif text-[28px] tracking-[0.04em] text-[#F5C45E] font-semibold uppercase">
+                  Zelasta
+                </span>
+                <span className="text-[10px] tracking-[0.22em] text-[#E6C8D0] uppercase mt-1 font-medium">
+                  SKIN &amp; HAIR CLINIC
+                </span>
+              </div>
             </div>
 
             <p className="mt-4 text-[13px] text-white/80 leading-relaxed">
@@ -65,7 +75,7 @@ export default function Footer() {
           </div>
 
           {/* Skin Services */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-3">
             <h3 className="text-[11px] tracking-[0.18em] uppercase text-[#F2C7D0] font-semibold mb-4">
               Skin Care
             </h3>
@@ -120,18 +130,18 @@ export default function Footer() {
         </div>
 
         {/* Bottom Copyright */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[12px] text-white/65">
+        <div className="pt-6 sm:pr-36 flex flex-col sm:flex-row items-center justify-between gap-3 text-[12px] text-white/65">
           <p>
             &copy; 2026 Zelasta Skin and Hair Clinic. All rights reserved.
           </p>
           <div className="flex items-center gap-5">
-            <Link href="#services" className="hover:text-white transition-colors">
+            <Link href="/#services" className="hover:text-white transition-colors">
               Services
             </Link>
-            <Link href="#concerns" className="hover:text-white transition-colors">
+            <Link href="/#concerns" className="hover:text-white transition-colors">
               Concerns
             </Link>
-            <Link href="#reviews" className="hover:text-white transition-colors">
+            <Link href="/#reviews" className="hover:text-white transition-colors">
               Reviews
             </Link>
           </div>

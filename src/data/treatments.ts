@@ -13,6 +13,8 @@ export interface Treatment {
   comfort: string;
   offerBadge: string;
   image: string;
+  overviewImages?: [string, string];
+  overviewImagePositions?: [string, string];
 }
 
 function createTreatment(
@@ -27,6 +29,8 @@ function createTreatment(
     downtime?: string;
     comfort?: string;
     offerBadge?: string;
+    overviewImages?: [string, string];
+    overviewImagePositions?: [string, string];
   }
 ): Treatment {
   return {
@@ -45,8 +49,13 @@ function createTreatment(
     downtime: options?.downtime ?? "Minimal to None",
     comfort: options?.comfort ?? "Comfortable & Guided",
     offerBadge:
-      options?.offerBadge ?? "40% OFF All Services • Free Consultation",
+      options?.offerBadge ??
+      (category === "Hair"
+        ? "20% OFF Hair Services • Free Consultation"
+        : "30% OFF Skin Services • Free Consultation"),
     image,
+    overviewImages: options?.overviewImages,
+    overviewImagePositions: options?.overviewImagePositions,
   };
 }
 
@@ -73,7 +82,15 @@ export const treatments: Treatment[] = [
     "Hair Treatment",
     "US-FDA approved diode laser hair reduction for face & body.",
     "/images/service-laser-hair-men.jpg",
-    { sessionTime: "20–60 mins", downtime: "None", comfort: "Cooling & Comfortable" }
+    {
+      sessionTime: "20–60 mins",
+      downtime: "None",
+      comfort: "Cooling & Comfortable",
+      overviewImages: [
+        "/images/overview-laser-hair-removal-1.jpg",
+        "/images/overview-laser-hair-removal-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "exosomes",
@@ -81,7 +98,13 @@ export const treatments: Treatment[] = [
     "Hair",
     "Hair Treatment",
     "Regenerative exosome scalp signaling for stubborn hair thinning.",
-    "/images/zelasta-hair-hero-desktop.jpg"
+    "/images/service-exosomes-hair.jpg",
+    {
+      overviewImages: [
+        "/images/overview-exosomes-hair-1.jpg",
+        "/images/overview-exosomes-hair-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "hair-treatment",
@@ -89,7 +112,13 @@ export const treatments: Treatment[] = [
     "Hair",
     "Hair Treatment",
     "Comprehensive medical diagnosis and care for hair fall and scalp health.",
-    "/images/promo-haircare.jpg"
+    "/images/service-hair-fall.jpg",
+    {
+      overviewImages: [
+        "/images/overview-hair-treatment-1.jpg",
+        "/images/overview-hair-treatment-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "alopecia",
@@ -97,7 +126,13 @@ export const treatments: Treatment[] = [
     "Hair",
     "Hair Treatment",
     "Targeted dermatological protocols for alopecia areata and patchy hair loss.",
-    "/images/service-hair-gfc-men.jpg"
+    "/images/service-alopecia.jpg",
+    {
+      overviewImages: [
+        "/images/overview-alopecia-1.jpg",
+        "/images/overview-alopecia-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "gfc",
@@ -105,7 +140,13 @@ export const treatments: Treatment[] = [
     "Hair",
     "Hair Treatment",
     "Autologous Growth Factor Concentrate to reactivate dormant follicles.",
-    "/images/service-hair-gfc-men.jpg"
+    "/images/service-hair-gfc-men.jpg",
+    {
+      overviewImages: [
+        "/images/overview-gfc-1.jpg",
+        "/images/overview-gfc-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "prp",
@@ -113,7 +154,14 @@ export const treatments: Treatment[] = [
     "Hair",
     "Hair Treatment",
     "Platelet-Rich Plasma therapy to strengthen roots and reduce shedding.",
-    "/images/offer-hair-prp.jpg"
+    "/images/offer-hair-prp.jpg",
+    {
+      overviewImages: [
+        "/images/overview-prp-1.jpg",
+        "/images/overview-prp-2.jpg",
+      ],
+      overviewImagePositions: ["40% center", "center center"],
+    }
   ),
   createTreatment(
     "qr678",
@@ -122,7 +170,15 @@ export const treatments: Treatment[] = [
     "Hair Treatment",
     "Clinically tested biomimetic peptide formula for hair density.",
     "/images/offer-hair-therapy.jpg",
-    { sessionTime: "20–30 mins", downtime: "None", comfort: "Virtually painless" }
+    {
+      sessionTime: "20–30 mins",
+      downtime: "None",
+      comfort: "Virtually painless",
+      overviewImages: [
+        "/images/overview-qr678-1.jpg",
+        "/images/overview-qr678-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "hair-fillers",
@@ -130,7 +186,14 @@ export const treatments: Treatment[] = [
     "Hair",
     "Hair Treatment",
     "Sustained-release peptide & hyaluronic complex for thicker hair strands.",
-    "/images/service-hair-transplant-men.jpg"
+    "/images/service-hair-transplant-men.jpg",
+    {
+      overviewImages: [
+        "/images/overview-hair-fillers-1.jpg",
+        "/images/overview-hair-fillers-2.jpg",
+      ],
+      overviewImagePositions: ["center center", "65% center"],
+    }
   ),
 
   // ================= 2. SKIN TREATMENT =================
@@ -140,7 +203,7 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Precision smoothing for forehead lines, frown lines & crow's feet.",
-    "/images/service-anti-aging-men.jpg",
+    "/images/service-anti-wrinkle.jpg",
     { sessionTime: "15–20 mins", downtime: "None" }
   ),
   createTreatment(
@@ -149,7 +212,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Gentle brightening infusion for soft, luminous glass-skin radiance.",
-    "/images/service-medi-facial-women.jpg"
+    "/images/service-medi-facial-women.jpg",
+    {
+      overviewImages: [
+        "/images/overview-baby-glow-1.jpg",
+        "/images/overview-baby-glow-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "anti-aging-treatment",
@@ -157,7 +226,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Collagen-restoring protocols for fine lines, firmness & elasticity.",
-    "/images/service-anti-aging-treatment.jpg"
+    "/images/service-anti-aging-treatment.jpg",
+    {
+      overviewImages: [
+        "/images/overview-anti-aging-1.jpg",
+        "/images/overview-anti-aging-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "dermal-fillers",
@@ -165,7 +240,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Hyaluronic acid volume restoration for natural facial balance.",
-    "/images/zelasta-lifting-hero-desktop.jpg"
+    "/images/service-dermal-fillers.jpg",
+    {
+      overviewImages: [
+        "/images/overview-dermal-fillers-1.jpg",
+        "/images/overview-dermal-fillers-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "rejubooster-treatment",
@@ -173,7 +254,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Intensive skin-revitalizing booster for hydration and barrier repair.",
-    "/images/service-medi-facial-women.jpg"
+    "/images/service-medi-facial-women.jpg",
+    {
+      overviewImages: [
+        "/images/overview-rejubooster-1.jpg",
+        "/images/overview-rejubooster-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "pdrn",
@@ -181,7 +268,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Polynucleotide cellular repair for resilient, hydrated skin.",
-    "/images/offer-facials.jpg"
+    "/images/offer-facials.jpg",
+    {
+      overviewImages: [
+        "/images/overview-pdrn-1.jpg",
+        "/images/service-peels-melasma.jpg",
+      ],
+    }
   ),
   createTreatment(
     "exosome",
@@ -189,7 +282,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Next-generation exosome therapy for skin regeneration and calm tone.",
-    "/images/zelasta-lifting-hero-desktop.jpg"
+    "/images/service-exosome-skin.jpg",
+    {
+      overviewImages: [
+        "/images/overview-exosome-1.jpg",
+        "/images/overview-exosome-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "profhilo",
@@ -197,7 +296,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Bio-remodeling hyaluronic treatment for deep hydration and skin laxity.",
-    "/images/how-results-glow.jpg"
+    "/images/how-results-glow.jpg",
+    {
+      overviewImages: [
+        "/images/overview-profhilo-1.jpg",
+        "/images/overview-profhilo-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "skin-booster",
@@ -205,15 +310,27 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Micro-hyaluronic infusions for dewy, plump skin texture.",
-    "/images/service-medi-facial-women.jpg"
+    "/images/service-skin-booster.jpg",
+    {
+      overviewImages: [
+        "/images/overview-skin-booster-1.jpg",
+        "/images/overview-skin-booster-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "collagen-stimulator",
-    "Collagen Stimulator (Collagen)",
+    "Collagen Stimulator",
     "Skin",
     "Skin Treatment",
     "Biostimulatory protocols that rebuild natural dermal collagen.",
-    "/images/service-anti-aging-men.jpg"
+    "/images/service-anti-aging-treatment.jpg",
+    {
+      overviewImages: [
+        "/images/overview-collagen-stimulator-1.jpg",
+        "/images/overview-collagen-stimulator-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "skin-tightening-treatment",
@@ -221,7 +338,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Non-surgical lifting and firming for facial and neck contours.",
-    "/images/zelasta-lifting-hero-desktop.jpg"
+    "/images/service-skin-tightening.jpg",
+    {
+      overviewImages: [
+        "/images/overview-skin-tightening-1.jpg",
+        "/images/service-skin-tightening.jpg",
+      ],
+    }
   ),
   createTreatment(
     "pigmentation-treatment",
@@ -229,7 +352,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Targeted laser & peel care for dark spots and uneven tone.",
-    "/images/service-laser-men.jpg"
+    "/images/service-pigmentation.jpg",
+    {
+      overviewImages: [
+        "/images/overview-pigmentation-1.jpg",
+        "/images/overview-pigmentation-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "skin-brightening",
@@ -245,7 +374,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Safe clinical de-tanning to restore your natural, even skin tone.",
-    "/images/service-laser-men.jpg"
+    "/images/service-laser-men.jpg",
+    {
+      overviewImages: [
+        "/images/overview-tan-removal-1.jpg",
+        "/images/overview-tan-removal-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "carbon-laser",
@@ -254,7 +389,14 @@ export const treatments: Treatment[] = [
     "Skin Treatment",
     "Hollywood Carbon Peel for pore tightening, oil control & instant glow.",
     "/images/offer-brightening.jpg",
-    { sessionTime: "30 mins", downtime: "None" }
+    {
+      sessionTime: "30 mins",
+      downtime: "None",
+      overviewImages: [
+        "/images/service-laser-men.jpg",
+        "/images/service-pico-laser.jpg",
+      ],
+    }
   ),
   createTreatment(
     "pico-laser",
@@ -262,7 +404,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Picosecond laser pulses for stubborn pigment, melasma & tone clarity.",
-    "/images/zelasta-laser-hero-desktop.jpg"
+    "/images/service-pico-laser.jpg",
+    {
+      overviewImages: [
+        "/images/overview-pico-laser-1.jpg",
+        "/images/overview-pico-laser-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "laser-toning",
@@ -270,7 +418,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Gentle Q-switched laser toning for brighter, even-toned skin.",
-    "/images/service-laser-men.jpg"
+    "/images/service-laser-men.jpg",
+    {
+      overviewImages: [
+        "/images/overview-laser-toning-1.jpg",
+        "/images/overview-laser-toning-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "melasma",
@@ -278,7 +432,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Gentle, barrier-safe medical protocols for stubborn melasma patches.",
-    "/images/service-peels-melasma.jpg"
+    "/images/service-melasma.png",
+    {
+      overviewImages: [
+        "/images/overview-melasma-1.jpg",
+        "/images/overview-melasma-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "dark-circle-treatment",
@@ -286,7 +446,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Under-eye brightening & hydration care for tired dark circles.",
-    "/images/explore-concern-portrait.jpg"
+    "/images/explore-concern-portrait.jpg",
+    {
+      overviewImages: [
+        "/images/overview-dark-circle-1.jpg",
+        "/images/overview-dark-circle-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "stretch-marks-treatment",
@@ -294,7 +460,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Skin Treatment",
     "Collagen remodeling lasers and MNRF to soften stretch mark texture.",
-    "/images/service-acne-mnrf-men.jpg"
+    "/images/service-stretch-marks.jpg",
+    {
+      overviewImages: [
+        "/images/overview-stretch-marks-1.jpg",
+        "/images/overview-stretch-marks-2.jpg",
+      ],
+    }
   ),
 
   // ================= 3. ACNE, SCARS & MARKS =================
@@ -304,7 +476,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Acne, Scars & Marks",
     "Targeted release of tethered rolling acne scars for smoother skin.",
-    "/images/service-acne-mnrf-men.jpg"
+    "/images/service-subcision.jpg",
+    {
+      overviewImages: [
+        "/images/overview-subcision-1.jpg",
+        "/images/overview-subcision-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "acne-treatment",
@@ -312,7 +490,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Acne, Scars & Marks",
     "Medical-grade protocols to calm active breakouts and excess sebum.",
-    "/images/service-peels-melasma.jpg"
+    "/images/service-peels-melasma.jpg",
+    {
+      overviewImages: [
+        "/images/overview-acne-treatment-1.jpg",
+        "/images/overview-acne-treatment-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "acne-scar",
@@ -320,7 +504,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Acne, Scars & Marks",
     "Multi-modality scar revision for smoother texture and clearer skin.",
-    "/images/service-acne-mnrf-men.jpg"
+    "/images/service-acne-scar.jpg",
+    {
+      overviewImages: [
+        "/images/overview-acne-scar-1.jpg",
+        "/images/overview-acne-scar-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "mnrf",
@@ -328,7 +518,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Acne, Scars & Marks",
     "Microneedling Radiofrequency for deep acne scars and pore tightening.",
-    "/images/service-acne-mnrf-men.jpg"
+    "/images/service-acne-mnrf-men.jpg",
+    {
+      overviewImages: [
+        "/images/overview-mnrf-1.jpg",
+        "/images/overview-mnrf-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "acne-peels",
@@ -336,7 +532,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Acne, Scars & Marks",
     "Clarifying salicylic & medical peels to unclog pores and fade marks.",
-    "/images/service-peels-melasma.jpg"
+    "/images/service-acne-peels.jpg",
+    {
+      overviewImages: [
+        "/images/overview-acne-peels-1.jpg",
+        "/images/overview-acne-peels-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "dermapen",
@@ -344,7 +546,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Acne, Scars & Marks",
     "Precision microneedling to stimulate collagen and refine skin texture.",
-    "/images/service-acne-mnrf-men.jpg"
+    "/images/service-acne-mnrf-men.jpg",
+    {
+      overviewImages: [
+        "/images/overview-dermapen-1.jpg",
+        "/images/overview-dermapen-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "tattoo-removal",
@@ -352,7 +560,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Acne, Scars & Marks",
     "Safe Q-switched laser ink clearance with minimal scarring risk.",
-    "/images/service-laser-men.jpg"
+    "/images/service-tattoo-removal.jpg",
+    {
+      overviewImages: [
+        "/images/overview-tattoo-removal-1.jpg",
+        "/images/overview-tattoo-removal-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "wart-removal",
@@ -360,8 +574,14 @@ export const treatments: Treatment[] = [
     "Skin",
     "Acne, Scars & Marks",
     "Single-session sterile RF & laser removal for warts and skin tags.",
-    "/images/zelasta-laser-hero-desktop.jpg",
-    { sessionTime: "15–25 mins" }
+    "/images/service-wart-removal.jpg",
+    {
+      sessionTime: "15–25 mins",
+      overviewImages: [
+        "/images/overview-wart-removal-1.jpg",
+        "/images/overview-wart-removal-2.jpg",
+      ],
+    }
   ),
 
   // ================= 4. REJUVENATION & GLOW =================
@@ -371,7 +591,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Rejuvenation & Glow",
     "Autologous growth factor facial rejuvenation for firmer, glowing skin.",
-    "/images/service-medi-facial-women.jpg"
+    "/images/service-gfc-treatment.jpg",
+    {
+      overviewImages: [
+        "/images/overview-gfc-treatment-1.jpg",
+        "/images/overview-gfc-treatment-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "mesotherapy",
@@ -379,7 +605,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Rejuvenation & Glow",
     "Micro-infusions of vitamins, peptides & hyaluronic acid for radiance.",
-    "/images/zelasta-lifting-hero-desktop.jpg"
+    "/images/service-mesotherapy.jpg",
+    {
+      overviewImages: [
+        "/images/overview-mesotherapy-1.jpg",
+        "/images/overview-mesotherapy-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "skin-rejuvenation",
@@ -387,7 +619,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Rejuvenation & Glow",
     "Restorative clinical care to refresh dull, sun-stressed skin.",
-    "/images/service-anti-aging-men.jpg"
+    "/images/service-skin-rejuvenation.jpg",
+    {
+      overviewImages: [
+        "/images/overview-skin-rejuvenation-1.jpg",
+        "/images/overview-skin-rejuvenation-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "laser-skin-resurfacing",
@@ -395,7 +633,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Rejuvenation & Glow",
     "Fractional laser renewal for smoother texture, tone & fine lines.",
-    "/images/service-laser-men.jpg"
+    "/images/service-laser-resurfacing.webp",
+    {
+      overviewImages: [
+        "/images/overview-laser-resurfacing-1.jpg",
+        "/images/overview-laser-resurfacing-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "skin-treatment",
@@ -403,7 +647,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Rejuvenation & Glow",
     "Personalized dermatologist-led skin health plans for women and men.",
-    "/images/how-results-glow.jpg"
+    "/images/service-skin-treatment.jpg",
+    {
+      overviewImages: [
+        "/images/overview-skin-treatment-1.jpg",
+        "/images/overview-skin-treatment-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "vampire-facial",
@@ -411,7 +661,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Rejuvenation & Glow",
     "Microneedling paired with autologous PRP for youthful skin renewal.",
-    "/images/offer-facials.jpg"
+    "/images/service-vampire-facial.jpg",
+    {
+      overviewImages: [
+        "/images/overview-vampire-facial-1.jpg",
+        "/images/overview-vampire-facial-2.jpg",
+      ],
+    }
   ),
 
   // ================= 5. MEDI FACIAL TREATMENTS =================
@@ -421,7 +677,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Medi Facial Treatments",
     "Signature brightening medi-facial for instant luminosity and clarity.",
-    "/images/service-medi-facial-women.jpg"
+    "/images/service-lumiera-facial.jpg",
+    {
+      overviewImages: [
+        "/images/overview-lumiera-facial-1.jpg",
+        "/images/overview-lumiera-facial-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "medi-facial",
@@ -429,7 +691,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Medi Facial Treatments",
     "Dermatologist-formulated medical facials tailored to your skin type.",
-    "/images/offer-facials.jpg"
+    "/images/offer-facials.jpg",
+    {
+      overviewImages: [
+        "/images/overview-medi-facial-1.jpg",
+        "/images/overview-medi-facial-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "hydra-facials-and-all",
@@ -437,8 +705,16 @@ export const treatments: Treatment[] = [
     "Skin",
     "Medi Facial Treatments",
     "Multi-step vortex cleansing, exfoliation & deep hyaluronic hydration.",
-    "/images/service-medi-facial-women.jpg",
-    { sessionTime: "45 mins", downtime: "None", comfort: "Soothing & Painless" }
+    "/images/service-hydra-facial-hero.jpg",
+    {
+      sessionTime: "45 mins",
+      downtime: "None",
+      comfort: "Soothing & Painless",
+      overviewImages: [
+        "/images/overview-hydra-facial-1.jpg",
+        "/images/overview-hydra-facial-2.jpg",
+      ],
+    }
   ),
 
   // ================= 6. OTHER TREATMENTS =================
@@ -448,7 +724,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Other Treatments",
     "Natural-looking semi-permanent brow, lip & beauty enhancements.",
-    "/images/service-microblading.jpg"
+    "/images/service-microblading.jpg",
+    {
+      overviewImages: [
+        "/images/overview-semi-permanent-makeup-1.jpg",
+        "/images/overview-semi-permanent-makeup-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "microblading",
@@ -456,7 +738,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Other Treatments",
     "Precision hair-stroke eyebrow shaping for fuller, natural brows.",
-    "/images/service-microblading.jpg"
+    "/images/service-microblading-new.jpg",
+    {
+      overviewImages: [
+        "/images/overview-microblading-1.jpg",
+        "/images/overview-microblading-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "iv-treatment",
@@ -464,7 +752,13 @@ export const treatments: Treatment[] = [
     "Skin",
     "Other Treatments",
     "Doctor-supervised intravenous wellness and skin radiance infusions.",
-    "/images/service-iv-drip-glow.jpg"
+    "/images/service-iv-drip-glow.jpg",
+    {
+      overviewImages: [
+        "/images/overview-iv-treatment-1.jpg",
+        "/images/overview-iv-treatment-2.jpg",
+      ],
+    }
   ),
   createTreatment(
     "iv-drips",
@@ -472,7 +766,14 @@ export const treatments: Treatment[] = [
     "Skin",
     "Other Treatments",
     "Antioxidant & vitamin IV drips for skin glow and cellular vitality.",
-    "/images/service-iv-drip-glow.jpg"
+    "/images/service-iv-drip-glow.jpg",
+    {
+      overviewImages: [
+        "/images/overview-iv-drips-1.jpg",
+        "/images/overview-iv-drips-2.jpg",
+      ],
+      overviewImagePositions: ["center 42%", "center 65%"],
+    }
   ),
 ];
 
