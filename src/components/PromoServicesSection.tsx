@@ -7,12 +7,12 @@ export default function PromoServicesSection() {
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Section Heading */}
         <div className="mb-8 sm:mb-10">
-          <p className="text-[11px] tracking-[0.2em] uppercase text-[#7A636E] font-medium mb-2">
+          <p className="text-[11px] tracking-[0.2em] uppercase text-[#B5822A] font-semibold mb-2">
             CURATED TREATMENTS
           </p>
-          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
             Our Signature{" "}
-            <span className="text-[#5B2340]">Services</span>
+            <span className="text-[#B5822A]">Services</span>
           </h2>
         </div>
 
@@ -20,13 +20,13 @@ export default function PromoServicesSection() {
           {/* Card 1: Hair Restoration & Transplant */}
           <div className="relative overflow-hidden rounded-2xl bg-[#FAF3F2] min-h-[270px] sm:min-h-[290px] flex items-center border border-[#E8DCDD]">
             <div className="relative z-10 p-7 sm:p-9 max-w-[62%] sm:max-w-[58%]">
-              <span className="inline-block bg-[#7D3C5C] text-white text-[11px] tracking-[0.06em] uppercase font-medium px-4 py-1.5 rounded-full mb-4">
-                Starting ₹40,000
+              <span className="inline-block bg-[#7D3C5C] border border-[#D4A446]/55 text-white text-[11px] tracking-[0.06em] uppercase font-medium px-4 py-1.5 rounded-full mb-4">
+                20% OFF Hair Services
               </span>
 
-              <h2 className="font-serif text-[26px] sm:text-[30px] font-normal leading-[1.18] text-[#331A28] mb-2.5">
+              <h2 className="font-serif text-[26px] sm:text-[30px] font-normal leading-[1.18] text-[#3B182B] mb-2.5">
                 Special{" "}
-                <span className="text-[#5B2340]">Hair Care</span>{" "}
+                <span className="text-[#B5822A]">Hair Care</span>{" "}
                 Treatments
               </h2>
 
@@ -77,14 +77,14 @@ export default function PromoServicesSection() {
           {/* Card 2: Skin & Laser Treatments */}
           <div className="relative overflow-hidden rounded-2xl bg-[#5B2340] min-h-[270px] sm:min-h-[290px] flex items-center shadow-[0_12px_30px_rgba(91,35,64,0.14)]">
             <div className="relative z-10 p-7 sm:p-9 max-w-[62%] sm:max-w-[58%]">
-              <span className="inline-block bg-white/15 text-white text-[11px] tracking-[0.06em] uppercase font-medium px-4 py-1.5 rounded-full mb-4">
-                30% OFF Skin &bull; 20% OFF Hair
+              <span className="inline-block bg-[#F5C45E]/15 border border-[#F5C45E]/45 text-[#F5C45E] text-[11px] tracking-[0.06em] uppercase font-medium px-4 py-1.5 rounded-full mb-4">
+                30% OFF Skin Services
               </span>
 
               <h2 className="font-serif text-[26px] sm:text-[30px] font-normal leading-[1.18] text-white mb-2.5">
                 Save Big on
                 <br />
-                <span className="text-[#F2C7D0]">Skin &amp; Laser</span>
+                <span className="text-[#F5C45E]">Skin &amp; Laser</span>
               </h2>
 
               <p className="text-[13px] text-white/80 leading-relaxed mb-6">

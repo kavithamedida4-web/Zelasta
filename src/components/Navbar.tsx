@@ -3,7 +3,6 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import AppointmentModal from "@/components/AppointmentModal";
 import {
   getTreatmentsByCategory,
   type Treatment,
@@ -26,7 +25,6 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileCategory, setMobileCategory] =
     useState<TreatmentCategory>("Skin");
-  const [appointmentOpen, setAppointmentOpen] = useState(false);
   const [openCategory, setOpenCategory] = useState<TreatmentCategory | null>(
     null
   );
@@ -43,7 +41,7 @@ export default function Navbar() {
 
   return (
     <header
-      className="w-full sticky top-0 z-50 bg-[#3B182B] border-b border-[#5B2340]"
+      className="w-full sticky top-0 z-50 bg-[#3B182B] border-b border-[#F5C45E]/30"
       onMouseLeave={() => setOpenCategory(null)}
     >
       <nav className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12 py-4 flex items-center justify-between gap-4">
@@ -87,14 +85,14 @@ export default function Navbar() {
                   }}
                   className={`inline-flex items-center gap-1.5 text-[13px] font-medium whitespace-nowrap py-1.5 transition-colors cursor-pointer ${
                     isOpen
-                      ? "text-[#F2C7D0]"
-                      : "text-white/95 hover:text-[#F2C7D0]"
+                      ? "text-[#F5C45E]"
+                      : "text-white/95 hover:text-[#F5C45E]"
                   }`}
                 >
                   <span>{cat}</span>
                   <svg
                     className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                      isOpen ? "rotate-180 text-[#F2C7D0]" : ""
+                      isOpen ? "rotate-180 text-[#F5C45E]" : ""
                     }`}
                     viewBox="0 0 24 24"
                     fill="none"
@@ -112,7 +110,7 @@ export default function Navbar() {
           <li onMouseEnter={() => setOpenCategory(null)}>
             <Link
               href="/blog"
-              className="inline-flex items-center text-[13px] font-medium whitespace-nowrap py-1.5 text-white/95 hover:text-[#F2C7D0] transition-colors"
+              className="inline-flex items-center text-[13px] font-medium whitespace-nowrap py-1.5 text-white/95 hover:text-[#F5C45E] transition-colors"
             >
               Blog
             </Link>
@@ -121,13 +119,12 @@ export default function Navbar() {
 
         {/* Right: Schedule Appointment Outlined Pill + Mobile Toggle */}
         <div className="flex items-center gap-3 shrink-0">
-          <button
-            type="button"
-            onClick={() => setAppointmentOpen(true)}
-            className="hidden sm:inline-flex items-center justify-center rounded-full border border-white/55 hover:border-[#FAF3F2] hover:bg-[#FAF3F2] text-white hover:text-[#3B182B] text-[11px] tracking-[0.14em] uppercase font-medium px-6 py-2.5 transition-all whitespace-nowrap cursor-pointer"
+          <Link
+            href="/contact"
+            className="hidden sm:inline-flex items-center justify-center rounded-full border border-[#F5C45E]/70 hover:border-[#F5C45E] hover:bg-[#F5C45E] text-[#F5C45E] hover:text-[#3B182B] text-[11px] tracking-[0.14em] uppercase font-semibold px-6 py-2.5 transition-all whitespace-nowrap"
           >
             SCHEDULE AN APPOINTMENT
-          </button>
+          </Link>
 
           <button
             type="button"
@@ -456,24 +453,16 @@ export default function Navbar() {
             >
               News &amp; Blogs &rarr;
             </Link>
-            <button
-              type="button"
-              onClick={() => {
-                setMobileOpen(false);
-                setAppointmentOpen(true);
-              }}
-              className="w-full rounded-full bg-[#5B2340] text-white text-[11px] tracking-[0.12em] uppercase font-semibold py-2.5 cursor-pointer"
+            <Link
+              href="/contact"
+              onClick={() => setMobileOpen(false)}
+              className="block w-full text-center rounded-full bg-[#5B2340] text-white text-[11px] tracking-[0.12em] uppercase font-semibold py-2.5"
             >
               SCHEDULE AN APPOINTMENT
-            </button>
+            </Link>
           </div>
         </div>
       )}
-
-      <AppointmentModal
-        open={appointmentOpen}
-        onClose={() => setAppointmentOpen(false)}
-      />
     </header>
   );
 }

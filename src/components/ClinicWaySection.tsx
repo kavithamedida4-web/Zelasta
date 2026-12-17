@@ -3,7 +3,7 @@ import Image from "next/image";
 const clinicHighlights = [
   {
     title: "Individual Program for Each Client",
-    subtitle: "Personalised Skin & Hair Protocols",
+    subtitle: "Personalized Skin & Hair Protocols",
     image: "/images/zelasta-laser-hero-desktop.jpg",
     alt: "Private luxury dermatology suite at Zelasta Skin and Hair Clinic",
   },
@@ -28,10 +28,10 @@ export default function ClinicWaySection() {
             THE ZELASTA WAY
           </p>
 
-          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
             Discover The Gateway To Extraordinary
             <br className="hidden sm:block" /> Beauty At{" "}
-            <span className="text-[#5B2340]">Zelasta</span>
+            <span className="text-[#B5822A]">Zelasta</span>
           </h2>
 
           {/* Delicate Botanical Divider */}

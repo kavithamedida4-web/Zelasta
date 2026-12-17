@@ -19,7 +19,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "Zelasta Skin and Hair Clinic | Expert Care. Confident You.",
   description:
-    "Personalised skin & hair care for women & men by Dr. M.M.A. Siddiqui (30+ years experience) at Liberty Plaza, Tolichowki, Hyderabad.",
+    "Personalized skin & hair care for women & men by senior MD dermatologists at Liberty Plaza, Tolichowki, Hyderabad.",
   icons: {
     icon: "/images/zelasta-logo.png",
   },

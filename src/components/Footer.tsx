@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 
 const skinServices = [
   "Anti-Wrinkle Treatment",
@@ -11,7 +10,7 @@ const skinServices = [
 ];
 
 const hairServices = [
-  "Hair Transplantation (Starting ₹40,000)",
+  "Hair Transplantation (20% OFF)",
   "Laser Hair Removal",
   "Exosomes & Hair Treatment",
   "Alopecia Care",
@@ -31,7 +30,7 @@ export default function Footer() {
   return (
     <footer
       id="book"
-      className="w-full bg-[#3B182B] text-white pt-14 pb-20 sm:pb-10 border-t border-[#5B2340]"
+      className="w-full bg-[#3B182B] text-white pt-14 pb-20 sm:pb-10 border-t-2 border-[#F5C45E]/40"
     >
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 pb-12 border-b border-white/15">
@@ -58,25 +57,25 @@ export default function Footer() {
             <p className="mt-4 text-[13px] text-white/80 leading-relaxed">
               SKIN &bull; HAIR &bull; LASER &bull; AESTHETICS
               <br />
-              Personalised skin &amp; hair care for women &amp; men.
+              Personalized skin &amp; hair care for women &amp; men.
             </p>
 
-            <div className="mt-5 rounded-xl bg-white/10 border border-white/15 p-4">
-              <p className="font-serif text-[17px] text-white">
-                Dr. M.M.A. Siddiqui
+            <div className="mt-5 rounded-xl bg-white/10 border border-[#F5C45E]/30 p-4">
+              <p className="font-serif text-[17px] text-[#F5C45E]">
+                MD Dermatologist Led
               </p>
               <p className="text-[11px] text-[#E6C8D0] mt-0.5">
-                MBBS, DDVL (OSM) &bull; DNB (DERM/MED)
+                MBBS, DDVL &bull; DNB &bull; Clinical Dermatology
               </p>
-              <span className="inline-block mt-2 px-3 py-1 rounded-full bg-[#FAF3F2] text-[#3B182B] text-[10px] tracking-[0.1em] uppercase font-semibold">
-                30+ Years Experience
+              <span className="inline-block mt-2 px-3 py-1 rounded-full bg-[#F5C45E] text-[#3B182B] text-[10px] tracking-[0.1em] uppercase font-semibold">
+                Doctor-Supervised Care
               </span>
             </div>
           </div>
 
           {/* Skin Services */}
           <div className="lg:col-span-3">
-            <h3 className="text-[11px] tracking-[0.18em] uppercase text-[#F2C7D0] font-semibold mb-4">
+            <h3 className="text-[11px] tracking-[0.18em] uppercase text-[#F5C45E] font-semibold mb-4">
               Skin Care
             </h3>
             <ul className="space-y-2 text-[13px] text-white/80">
@@ -88,7 +87,7 @@ export default function Footer() {
 
           {/* Hair Services */}
           <div className="lg:col-span-3">
-            <h3 className="text-[11px] tracking-[0.18em] uppercase text-[#F2C7D0] font-semibold mb-4">
+            <h3 className="text-[11px] tracking-[0.18em] uppercase text-[#F5C45E] font-semibold mb-4">
               Hair Care
             </h3>
             <ul className="space-y-2 text-[13px] text-white/80">
@@ -100,7 +99,7 @@ export default function Footer() {
 
           {/* Laser & Clinic Contact */}
           <div className="lg:col-span-3">
-            <h3 className="text-[11px] tracking-[0.18em] uppercase text-[#F2C7D0] font-semibold mb-4">
+            <h3 className="text-[11px] tracking-[0.18em] uppercase text-[#F5C45E] font-semibold mb-4">
               Laser &amp; Visit Us
             </h3>
             <p className="text-[12.5px] text-white/75 leading-relaxed mb-4">
@@ -123,7 +122,7 @@ export default function Footer() {
                 </a>
               </p>
               <p className="inline-block px-3 py-1 rounded-full bg-white/15 text-[#F2C7D0] text-[11px] font-medium">
-                Every Tuesday: Free Consultation
+                30% OFF Skin &bull; 20% OFF Hair
               </p>
             </div>
           </div>
@@ -134,19 +133,8 @@ export default function Footer() {
           <p>
             &copy; 2026 Zelasta Skin and Hair Clinic. All rights reserved.
           </p>
-          <div className="flex items-center gap-5">
-            <Link href="/#services" className="hover:text-white transition-colors">
-              Services
-            </Link>
-            <Link href="/#concerns" className="hover:text-white transition-colors">
-              Concerns
-            </Link>
-            <Link href="/#reviews" className="hover:text-white transition-colors">
-              Reviews
-            </Link>
-          </div>
           <p>
-            Design and Developed by{" "}
+            Designed and Developed by{" "}
             <a
               href="https://www.edonesolution.com/"
               target="_blank"

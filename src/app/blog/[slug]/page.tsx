@@ -2,9 +2,9 @@ import { Suspense } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import CustomBlogArticle from "@/components/CustomBlogArticle";
 import { blogPosts, getBlogBySlug } from "@/data/blogs";
 
 export function generateStaticParams() {
@@ -19,7 +19,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getBlogBySlug(slug);
   if (!post) {
-    return { title: "Article Not Found | Zelasta Skin and Hair Clinic" };
+    return { title: "The Zelasta Journal | Zelasta Skin and Hair Clinic" };
   }
   return {
     title: `${post.title} | Zelasta Blog`,
@@ -34,7 +34,7 @@ async function BlogDetailContent({
 }) {
   const { slug } = await params;
   const post = getBlogBySlug(slug);
-  if (!post) notFound();
+  if (!post) return <CustomBlogArticle slug={slug} />;
 
   return (
     <main className="flex-1">
@@ -57,8 +57,6 @@ async function BlogDetailContent({
             <span className="px-3 py-1 rounded-full bg-white/15 font-semibold">
               {post.category}
             </span>
-            <span>{post.date}</span>
-            <span>&bull;</span>
             <span>{post.readTime}</span>
           </div>
 
@@ -92,7 +90,7 @@ async function BlogDetailContent({
         <div className="space-y-8">
           {post.sections.map((section) => (
             <section key={section.heading}>
-              <h2 className="font-serif text-[24px] sm:text-[28px] text-[#331A28] mb-2.5">
+              <h2 className="font-serif text-[24px] sm:text-[28px] text-[#3B182B] mb-2.5">
                 {section.heading}
               </h2>
               <p className="text-[15px] leading-[1.8] text-[#5C4A53]">
@@ -112,7 +110,7 @@ async function BlogDetailContent({
               {post.relatedTreatmentName} at Zelasta
             </h3>
             <p className="mt-1 text-[13px] text-[#6A5760]">
-              Every Tuesday Free Consultation &bull; Call +91 91777 87141
+              Private Clinic Consultations &bull; Call +91 91777 87141
             </p>
           </div>
 

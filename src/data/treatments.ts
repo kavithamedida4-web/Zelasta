@@ -39,7 +39,7 @@ function createTreatment(
     category,
     group,
     tagline,
-    description: `${name} at Zelasta Skin and Hair Clinic is planned and supervised by Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB — 30+ years experience) for safe, personalized ${category.toLowerCase()} results in Tolichowki, Hyderabad.`,
+    description: `${name} at Zelasta Skin and Hair Clinic is planned and supervised by experienced MD dermatologists for safe, personalized ${category.toLowerCase()} results in Tolichowki, Hyderabad.`,
     highlights: [
       `Doctor-supervised ${name} protocol`,
       "Tailored for both women and men",
@@ -51,8 +51,8 @@ function createTreatment(
     offerBadge:
       options?.offerBadge ??
       (category === "Hair"
-        ? "20% OFF Hair Services • Free Consultation"
-        : "30% OFF Skin Services • Free Consultation"),
+        ? "20% OFF Hair Services • Doctor-Led Care"
+        : "30% OFF Skin Services • Doctor-Led Care"),
     image,
     overviewImages: options?.overviewImages,
     overviewImagePositions: options?.overviewImagePositions,
@@ -66,13 +66,13 @@ export const treatments: Treatment[] = [
     "Hair Transplantation",
     "Hair",
     "Hair Treatment",
-    "Permanent FUE hairline & crown restoration starting at ₹40,000.",
+    "Permanent FUE hairline & crown restoration with 20% OFF Hair Services.",
     "/images/service-hair-transplant-men.jpg",
     {
       sessionTime: "Day procedure",
       downtime: "3–5 days recovery",
       comfort: "Local anesthesia",
-      offerBadge: "Starting ₹40,000 • Free Tuesday Consult",
+      offerBadge: "20% OFF Hair Services • Doctor-Led Care",
     }
   ),
   createTreatment(
@@ -136,7 +136,7 @@ export const treatments: Treatment[] = [
   ),
   createTreatment(
     "gfc",
-    "GFC",
+    "Growth Factor Concentrate (GFC)",
     "Hair",
     "Hair Treatment",
     "Autologous Growth Factor Concentrate to reactivate dormant follicles.",
@@ -150,7 +150,7 @@ export const treatments: Treatment[] = [
   ),
   createTreatment(
     "prp",
-    "PRP",
+    "Platelet-Rich Plasma (PRP)",
     "Hair",
     "Hair Treatment",
     "Platelet-Rich Plasma therapy to strengthen roots and reduce shedding.",
@@ -165,7 +165,7 @@ export const treatments: Treatment[] = [
   ),
   createTreatment(
     "qr678",
-    "QR678",
+    "QR678 Hair Regrowth Therapy",
     "Hair",
     "Hair Treatment",
     "Clinically tested biomimetic peptide formula for hair density.",
@@ -701,7 +701,7 @@ export const treatments: Treatment[] = [
   ),
   createTreatment(
     "hydra-facials-and-all",
-    "Hydra Facials and All",
+    "Hydra Facials",
     "Skin",
     "Medi Facial Treatments",
     "Multi-step vortex cleansing, exfoliation & deep hyaluronic hydration.",
@@ -827,7 +827,7 @@ export function getTreatmentBenefits(treatment: Treatment): TreatmentBenefit[] {
       {
         title: "MD Dermatologist Planned",
         detail:
-          "Every protocol is diagnosed and supervised by Dr. M.M.A. Siddiqui (30+ yrs experience).",
+          "Every protocol is diagnosed and supervised by an experienced MD dermatologist.",
       },
     ];
   }
@@ -849,7 +849,7 @@ export function getTreatmentBenefits(treatment: Treatment): TreatmentBenefit[] {
     {
       title: "MD Dermatologist Planned",
       detail:
-        "Customized by Dr. M.M.A. Siddiqui (30+ yrs experience) with guided post-care.",
+        "Customized by an MD dermatologist with guided post-care.",
     },
   ];
 }

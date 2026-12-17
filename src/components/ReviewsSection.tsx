@@ -13,7 +13,7 @@ const reviews: ReviewItem[] = [
   {
     id: "ananya",
     quote:
-      "My hair thinning slowed down within just three GFC & QR678 sessions at Zelasta. Dr. Siddiqui explained every step clearly, and my hair feels healthier and fuller than it has in years.",
+      "My hair thinning slowed down within just three GFC & QR678 sessions at Zelasta. The doctor explained every step clearly, and my hair feels healthier and fuller than it has in years.",
     name: "Ananya R.",
     treatment: "GFC & QR678 Hair Therapy",
   },
@@ -27,28 +27,28 @@ const reviews: ReviewItem[] = [
   {
     id: "priya",
     quote:
-      "The Hydrafacial and IV Gluta Drip gave my skin an instant, natural glow right before my sister’s wedding. It is a very hygienic clinic in Tolichowki with genuinely doctor-led care.",
+      "The HydraFacial and IV Gluta Drip gave my skin an instant, natural glow right before my sister’s wedding. It is a very hygienic clinic in Tolichowki with genuinely doctor-led care.",
     name: "Priya S.",
-    treatment: "Hydrafacial & Glow",
+    treatment: "HydraFacial & Glow",
   },
   {
     id: "rohan",
     quote:
-      "I visited Dr. M.M.A. Siddiqui for hair fall and anti-dandruff care. With 30+ years of experience, his diagnosis was spot-on and my hair density has improved steadily.",
+      "I visited Zelasta Clinic for hair fall and anti-dandruff care. Their dermatologist's diagnosis was spot-on and my hair density has improved steadily.",
     name: "Rohan V.",
     treatment: "Hair Clinic Protocol",
   },
   {
     id: "kavya",
     quote:
-      "Choosing Fractional CO2 Laser for my old acne scars was the best decision. Dr. Siddiqui tailored the settings for my sensitive skin, and my skin texture is noticeably smoother.",
+      "Choosing Fractional CO2 Laser for my old acne scars was the best decision. The dermatologist tailored the settings for my sensitive skin, and my skin texture is noticeably smoother.",
     name: "Kavya M.",
     treatment: "Acne & Scar Revision",
   },
   {
     id: "divya",
     quote:
-      "I booked a free Tuesday consultation at Zelasta and felt completely at ease. They offer honest advice for both skin and hair care with transparent pricing.",
+      "I booked a consultation at Zelasta and felt completely at ease. They offer honest advice for both skin and hair care with transparent pricing.",
     name: "Divya N.",
     treatment: "Skin & Hair Consultation",
   },
@@ -83,9 +83,9 @@ function ReviewCard({
             ))}
           </div>
 
-          <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FAF3F2] border border-[#E8DCDD] text-[#5B2340] text-[10px] tracking-[0.08em] uppercase font-semibold">
+          <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FAF3F2] border border-[#E5D3B8] text-[#5B2340] text-[10px] tracking-[0.08em] uppercase font-semibold">
             <svg
-              className="w-3 h-3"
+              className="w-3 h-3 text-[#C8963E]"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
@@ -111,7 +111,6 @@ function ReviewCard({
         <span className="text-[13.5px] font-semibold text-[#331A28]">
           {review.name}
         </span>
-        <span className="text-[11px] text-[#7A636E]">{review.treatment}</span>
       </div>
     </article>
   );
@@ -140,13 +139,13 @@ export default function ReviewsSection() {
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Centered Header */}
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="inline-block px-4 py-1.5 rounded-full bg-[#EFE1E4] text-[#5B2340] text-[10.5px] tracking-[0.16em] uppercase font-semibold mb-4">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-[#EFE1E4] border border-[#D4A446]/45 text-[#5B2340] text-[10.5px] tracking-[0.16em] uppercase font-semibold mb-4">
             CLIENT REVIEWS
           </span>
 
-          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
             What Our Clients{" "}
-            <span className="text-[#5B2340]">Say</span>
+            <span className="text-[#B5822A]">Say</span>
           </h2>
 
           <p className="mt-3 text-[13.5px] sm:text-[14px] text-[#6A5760] leading-relaxed max-w-xl mx-auto">

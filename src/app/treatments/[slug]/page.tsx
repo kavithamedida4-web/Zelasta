@@ -37,6 +37,15 @@ async function TreatmentDetailContent({
   const treatment = getTreatmentBySlug(slug);
   if (!treatment) notFound();
 
+  const titleWords = treatment.name.trim().split(/\s+/);
+  const splitIndex = Math.ceil(titleWords.length / 2);
+  const primaryTitlePart =
+    titleWords.length > 1
+      ? titleWords.slice(0, splitIndex).join(" ")
+      : treatment.name;
+  const goldTitlePart =
+    titleWords.length > 1 ? titleWords.slice(splitIndex).join(" ") : "";
+
   return (
     <main className="flex-1">
       {/* Starting Hero Section for Each Service (Special Editorial Mosaic Layout) */}
@@ -82,15 +91,21 @@ async function TreatmentDetailContent({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-12 items-center">
             {/* Left Hero Info */}
             <div className="lg:col-span-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full bg-white border border-[#E8DCDD] shadow-xs mb-3 sm:mb-5">
-                <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#5B2340]" />
+              <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full bg-white border border-[#E5D3B8] shadow-xs mb-3 sm:mb-5">
+                <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#B5822A]" />
                 <span className="text-[9.5px] sm:text-[10.5px] tracking-[0.14em] sm:tracking-[0.16em] uppercase font-semibold text-[#5B2340]">
                   {treatment.offerBadge}
                 </span>
               </div>
 
-              <h1 className="font-serif text-[32px] sm:text-[52px] lg:text-[58px] leading-[1.06] font-normal text-[#331A28]">
-                {treatment.name}
+              <h1 className="font-serif text-[32px] sm:text-[52px] lg:text-[58px] leading-[1.06] font-normal text-[#3B182B]">
+                {primaryTitlePart}
+                {goldTitlePart && (
+                  <>
+                    {" "}
+                    <span className="text-[#B5822A]">{goldTitlePart}</span>
+                  </>
+                )}
               </h1>
 
               <p className="mt-2 sm:mt-3.5 text-[13.5px] sm:text-[17px] leading-[1.55] sm:leading-[1.65] text-[#6A5760] max-w-lg">
@@ -125,9 +140,9 @@ async function TreatmentDetailContent({
                   <span>
                     Led by{" "}
                     <strong className="font-semibold text-[#331A28]">
-                      Dr. M.M.A. Siddiqui
+                      MD Dermatologists
                     </strong>{" "}
-                    (30+ Yrs)
+                    at Zelasta Clinic
                   </span>
                 </div>
               </div>

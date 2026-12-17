@@ -5,9 +5,9 @@ const steps = [
     step: "Step 01",
     title: "Consultation & Diagnosis",
     description:
-      "Meet Dr. M.M.A. Siddiqui (30+ yrs experience) for a thorough skin or scalp assessment and clear treatment plan.",
-    image: "/images/doctor-siddiqui.jpg",
-    alt: "Private dermatology consultation with Dr. M.M.A. Siddiqui at Zelasta Clinic",
+      "Meet our dermatology specialist for a thorough skin or scalp assessment and clear treatment plan.",
+    image: "/images/doctor-consultation.jpg",
+    alt: "Private dermatology consultation at Zelasta Clinic",
     objectPos: "object-[center_18%]",
     tabBg: "bg-[#FAF3F2]",
     cardBg: "bg-[#FAF3F2]",
@@ -51,11 +51,11 @@ export default function HowItWorksSection() {
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Centered Header */}
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
-          <p className="text-[11px] tracking-[0.22em] uppercase text-[#7A636E] font-medium mb-2">
+          <p className="text-[11px] tracking-[0.22em] uppercase text-[#B5822A] font-semibold mb-2">
             THE ZELASTA PROCESS
           </p>
-          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
-            How It <span className="text-[#5B2340]">Works</span>
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
+            How It <span className="text-[#B5822A]">Works</span>
           </h2>
           <p className="mt-3 text-[13.5px] sm:text-[14px] text-[#6A5760] leading-relaxed">
             Three simple steps from your initial consultation at Tolichowki to
@@ -72,7 +72,7 @@ export default function HowItWorksSection() {
                 <div
                   className={`${item.tabBg} rounded-t-2xl px-6 pt-3 pb-2 border-t border-l border-r ${item.border} relative z-10`}
                 >
-                  <span className="text-[11px] tracking-[0.16em] uppercase font-semibold text-[#5B2340]">
+                  <span className="text-[11px] tracking-[0.16em] uppercase font-semibold text-[#B5822A]">
                     {item.step}
                   </span>
                 </div>

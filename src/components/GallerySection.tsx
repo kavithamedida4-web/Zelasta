@@ -93,8 +93,8 @@ export default function GallerySection() {
           <span className="inline-block px-4 py-1.5 rounded-full bg-[#EFE1E4] text-[#5B2340] text-[10.5px] tracking-[0.16em] uppercase font-semibold mb-4">
             CLINIC GALLERY
           </span>
-          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
-            Inside <span className="text-[#5B2340]">Zelasta</span>
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
+            Inside <span className="text-[#B5822A]">Zelasta</span>
           </h2>
           <p className="mt-3 text-[13.5px] sm:text-[14px] text-[#6A5760] leading-relaxed">
             A glimpse into our doctor-led Skin, Hair &amp; Laser care suites for

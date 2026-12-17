@@ -10,7 +10,7 @@ export default function TreatmentBookingForm({
 }) {
   const [phone, setPhone] = useState("");
   const [selectedTreatment, setSelectedTreatment] = useState(defaultTreatment);
-  const [preferredDay, setPreferredDay] = useState("Tuesday (Free Consult)");
+  const [preferredDay, setPreferredDay] = useState("Weekday (Mon–Fri)");
   const [submitted, setSubmitted] = useState(false);
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -24,11 +24,11 @@ export default function TreatmentBookingForm({
       <p className="text-[10px] tracking-[0.2em] uppercase text-[#7D3C5C] font-semibold">
         PRIVATE CLINIC APPOINTMENT
       </p>
-      <h2 className="mt-1 font-serif text-[24px] leading-snug text-[#331A28]">
+      <h2 className="mt-1 font-serif text-[24px] leading-snug text-[#3B182B]">
         Book Your Consultation
       </h2>
       <p className="mt-1 text-[12px] text-[#6A5760]">
-        With Dr. M.M.A. Siddiqui &bull; Liberty Plaza, Tolichowki
+        MD Dermatologist Consultation &bull; Liberty Plaza, Tolichowki
       </p>
 
       {submitted ? (
@@ -113,11 +113,9 @@ export default function TreatmentBookingForm({
               onChange={(e) => setPreferredDay(e.target.value)}
               className="w-full rounded-lg bg-white border border-[#DFCFD2] px-3 py-2.5 text-[13px] text-[#331A28] outline-none focus:border-[#5B2340]"
             >
-              <option value="Tuesday (Free Consult)">
-                Tuesday (Free Consultation)
-              </option>
               <option value="Weekday (Mon–Fri)">Weekday (Mon–Fri)</option>
               <option value="Weekend (Sat–Sun)">Weekend (Sat–Sun)</option>
+              <option value="Video Consultation">Video Consultation</option>
             </select>
           </div>
 

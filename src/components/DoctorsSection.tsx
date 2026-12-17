@@ -3,19 +3,11 @@ import Link from "next/link";
 
 const doctors = [
   {
-    initials: "MS",
-    name: "DR. M.M.A. SIDDIQUI",
-    credentials: "MBBS, DDVL (OSM), DNB (DERM/MED) — Chief Dermatologist",
-    experience: "30+ YRS EXPERIENCE",
-    featured: true,
-    image: "/images/doctor-siddiqui.jpg",
-  },
-  {
     initials: "AK",
     name: "DR. AYESHA KHAN",
     credentials: "M.B.B.S., M.D. (Dermatology) — Skin & Laser Specialist",
     experience: "10+ YRS EXPERIENCE",
-    featured: false,
+    featured: true,
     image: "/images/doctor-ayesha.jpg",
   },
   {
@@ -64,9 +56,9 @@ export default function DoctorsSection() {
           <p className="text-[11px] tracking-[0.22em] uppercase text-[#7A636E] font-medium mb-2">
             YOUR DOCTORS
           </p>
-          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
             Meet The Masters Of{" "}
-            <span className="text-[#5B2340]">Aesthetics</span>
+            <span className="text-[#B5822A]">Aesthetics</span>
           </h2>
 
           {/* Delicate Botanical Divider */}
@@ -89,7 +81,7 @@ export default function DoctorsSection() {
         </div>
 
         {/* Circular Doctors Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 max-w-5xl mx-auto">
           {doctors.map((doctor) => (
             <div
               key={doctor.name}
@@ -150,7 +142,7 @@ export default function DoctorsSection() {
             href="#book"
             className="inline-flex items-center justify-center rounded-full border border-[#5B2340] text-[#331A28] hover:bg-[#5B2340] hover:text-white text-[11px] tracking-[0.14em] uppercase font-semibold px-8 py-3.5 transition-colors"
           >
-            BOOK TUESDAY FREE CONSULTATION
+            BOOK A PRIVATE CONSULTATION
           </Link>
         </div>
       </div>

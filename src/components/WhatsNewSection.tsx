@@ -51,12 +51,9 @@ export default function WhatsNewSection() {
       <div className="relative z-10 max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Header */}
         <div className="mb-8">
-          <p className="text-[11px] tracking-[0.22em] uppercase text-[#7A636E] font-medium mb-2">
-            OFFERS &bull; SEASONAL &bull; TRENDING &bull; NEW LAUNCHES
-          </p>
-          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
             What&rsquo;s new at{" "}
-            <span className="text-[#5B2340]">Zelasta</span>
+            <span className="text-[#B5822A]">Zelasta</span>
           </h2>
 
           {/* Filter Pills */}
@@ -88,7 +85,7 @@ export default function WhatsNewSection() {
             <div className="flex flex-col">
               <div className="relative overflow-hidden rounded-2xl bg-[#FFFDFC] border border-[#E8DCDD] p-7 sm:p-8 min-h-[380px] flex flex-col justify-between shadow-[0_8px_28px_rgba(51,26,40,0.05)]">
                 <div>
-                  <p className="text-[10px] tracking-[0.2em] uppercase text-[#7A636E] font-semibold">
+                  <p className="text-[10px] tracking-[0.2em] uppercase text-[#B5822A] font-semibold">
                     LIMITED PERIOD OFFER
                   </p>
                   <p className="font-serif text-[17px] text-[#7D3C5C] mt-1">
@@ -125,7 +122,7 @@ export default function WhatsNewSection() {
                 </div>
 
                 {/* Circular Inset Photo */}
-                <div className="absolute -bottom-6 -right-6 w-48 h-48 sm:w-52 sm:h-52 rounded-full overflow-hidden border-[6px] border-[#FAF3F2] shadow-lg">
+                <div className="absolute -bottom-6 -right-6 w-48 h-48 sm:w-52 sm:h-52 rounded-full overflow-hidden border-[6px] border-[#F3E4CB] ring-1 ring-[#D4A446]/40 shadow-lg">
                   <Image
                     src="/images/offer-brightening.jpg"
                     alt="Skin brightening laser toning treatment"
@@ -153,8 +150,8 @@ export default function WhatsNewSection() {
                 />
 
                 {/* Floating Inset Offer Card */}
-                <div className="relative z-10 bg-[#FFFDFC] rounded-xl p-5 sm:p-6 max-w-[270px] shadow-[0_12px_30px_rgba(34,12,24,0.22)] border border-[#E8DCDD]">
-                  <p className="text-[9px] tracking-[0.2em] uppercase text-[#7A636E] font-semibold">
+                <div className="relative z-10 bg-[#FFFDFC] rounded-xl p-5 sm:p-6 max-w-[270px] shadow-[0_12px_30px_rgba(34,12,24,0.22)] border border-[#E8D5B7]">
+                  <p className="text-[9px] tracking-[0.2em] uppercase text-[#B5822A] font-semibold">
                     HAIR CLINIC SPECIAL
                   </p>
                   <p className="mt-1 font-serif text-[13px] leading-snug text-[#7D3C5C]">
@@ -169,10 +166,10 @@ export default function WhatsNewSection() {
 
                   <div className="mt-3 flex items-center gap-3">
                     <span className="font-serif text-[22px] font-medium text-[#7D3C5C] whitespace-nowrap">
-                      ₹40,000
+                      20% OFF
                     </span>
                     <p className="text-[11px] leading-tight text-[#5C4A53]">
-                      Hair Transplant starting*
+                      On Hair Care Services*
                     </p>
                   </div>
 
@@ -188,18 +185,18 @@ export default function WhatsNewSection() {
               </div>
             </div>
 
-            {/* Card 3: Free Consultation */}
+            {/* Card 3: Private Dermatology Consultation */}
             <div className="flex flex-col">
-              <div className="relative overflow-hidden rounded-2xl bg-[#3B182B] min-h-[380px] flex flex-col items-center justify-between pt-7 px-6 shadow-[0_8px_28px_rgba(51,26,40,0.14)]">
+              <div className="relative overflow-hidden rounded-2xl bg-[#3B182B] border border-[#F5C45E]/30 min-h-[380px] flex flex-col items-center justify-between pt-7 px-6 shadow-[0_8px_28px_rgba(51,26,40,0.14)]">
                 <div className="relative z-10 text-center">
-                  <p className="text-[10px] tracking-[0.2em] uppercase text-[#E6C8D0] font-medium">
-                    EVERY TUESDAY
+                  <p className="text-[10px] tracking-[0.2em] uppercase text-[#F5C45E] font-semibold">
+                    PRIVATE CLINIC CARE
                   </p>
                   <h3 className="mt-2 font-serif text-[24px] sm:text-[26px] leading-[1.15] text-white font-medium tracking-wide">
-                    FREE CONSULTATION
+                    PERSONALIZED PLANS
                   </h3>
                   <p className="font-serif text-[17px] text-[#F2C7D0] mt-0.5">
-                    with Dr. M.M.A. Siddiqui
+                    Guided by MD Dermatologists
                   </p>
                 </div>
 
@@ -220,7 +217,7 @@ export default function WhatsNewSection() {
                   <div className="absolute inset-x-0 bottom-5 z-10 flex justify-center px-4">
                     <Link
                       href="#contact"
-                      className="inline-flex items-center justify-center bg-[#FAF3F2] hover:bg-white text-[#331A28] text-[10px] tracking-[0.14em] uppercase font-semibold px-6 py-2.5 rounded-full shadow-md transition-colors"
+                      className="inline-flex items-center justify-center bg-[#F5C45E] hover:bg-[#ebb442] text-[#3B182B] text-[10px] tracking-[0.14em] uppercase font-semibold px-6 py-2.5 rounded-full shadow-md transition-colors"
                     >
                       BOOK NOW
                     </Link>
@@ -241,7 +238,7 @@ export default function WhatsNewSection() {
               30+ Years of Clinical Dermatology Excellence
             </h3>
             <p className="text-[14px] text-[#6A5760] max-w-xl mx-auto">
-              Led by Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB), Zelasta Skin and
+              Led by experienced MD dermatologists, Zelasta Skin and
               Hair Clinic in Tolichowki, Hyderabad delivers trusted skin, hair,
               and laser care for women and men.
             </p>

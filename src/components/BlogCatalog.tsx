@@ -1,20 +1,41 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { blogPosts } from "@/data/blogs";
+import { blogPosts, type BlogPost } from "@/data/blogs";
+import {
+  CUSTOM_BLOGS_EVENT,
+  deleteCustomBlog,
+  loadCustomBlogs,
+} from "@/lib/customBlogs";
 
 type BlogFilter = "ALL" | "SKIN" | "HAIR";
 
 export default function BlogCatalog() {
   const [filter, setFilter] = useState<BlogFilter>("ALL");
+  const [customPosts, setCustomPosts] = useState<BlogPost[]>([]);
 
+  useEffect(() => {
+    const sync = () => setCustomPosts(loadCustomBlogs());
+    sync();
+    window.addEventListener(CUSTOM_BLOGS_EVENT, sync);
+    window.addEventListener("storage", sync);
+    return () => {
+      window.removeEventListener(CUSTOM_BLOGS_EVENT, sync);
+      window.removeEventListener("storage", sync);
+    };
+  }, []);
+
+  const customSlugs = new Set(customPosts.map((p) => p.slug));
   const featuredPost = blogPosts[0];
-  const gridPosts =
+  const baseGridPosts =
     filter === "ALL"
-      ? blogPosts.slice(1)
-      : blogPosts.filter((post) => post.category === filter);
+      ? [...customPosts, ...blogPosts.slice(1)]
+      : [...customPosts, ...blogPosts].filter(
+          (post) => post.category === filter
+        );
+  const gridPosts = baseGridPosts;
 
   return (
     <section className="w-full bg-[#FAF3F2] py-12 sm:py-16">
@@ -39,14 +60,14 @@ export default function BlogCatalog() {
             <p className="text-[10.5px] tracking-[0.18em] uppercase text-[#7D3C5C] font-semibold">
               FEATURED &bull; {featuredPost.category}
             </p>
-            <h2 className="mt-2.5 font-serif text-[26px] sm:text-[32px] leading-[1.2] text-[#331A28] group-hover:text-[#5B2340] transition-colors">
+            <h2 className="mt-2.5 font-serif text-[26px] sm:text-[32px] leading-[1.2] text-[#3B182B] group-hover:text-[#5B2340] transition-colors">
               {featuredPost.title}
             </h2>
             <p className="mt-3 text-[13.5px] leading-relaxed text-[#6A5760]">
               {featuredPost.excerpt}
             </p>
             <div className="mt-5 flex items-center justify-between text-[12px]">
-              <span className="text-[#7A636E]">{featuredPost.date}</span>
+              <span className="text-[#7A636E]">{featuredPost.readTime}</span>
               <span className="font-semibold text-[#5B2340] tracking-wider uppercase text-[11px]">
                 Read Article &rarr;
               </span>
@@ -86,40 +107,80 @@ export default function BlogCatalog() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {gridPosts.map((post) => (
-                <Link
-                  key={post.slug}
-                  href={`/blog/${post.slug}`}
-                  className="group rounded-xl bg-white border border-[#E8DCDD] overflow-hidden flex flex-col hover:border-[#5B2340]/50 hover:shadow-md transition-all"
-                >
-                  <div className="relative h-[180px] w-full">
-                    <Image
-                      src={post.image}
-                      alt={post.title}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 300px"
-                      className="object-cover group-hover:scale-[1.03] transition-transform duration-500"
-                    />
-                  </div>
+              {gridPosts.map((post) => {
+                const isCustom = customSlugs.has(post.slug);
+                const isExternalOrData =
+                  post.image.startsWith("data:") ||
+                  post.image.startsWith("http");
 
-                  <div className="p-5 flex-1 flex flex-col justify-between">
-                    <div>
-                      <p className="text-[10px] tracking-[0.16em] uppercase font-semibold text-[#7D3C5C]">
-                        {post.category}
-                      </p>
-                      <h3 className="mt-1.5 font-serif text-[18px] leading-snug text-[#331A28] group-hover:text-[#5B2340] transition-colors">
-                        {post.title}
-                      </h3>
-                      <p className="mt-1.5 text-[11px] text-[#7A636E]">
-                        {post.date}
-                      </p>
-                      <p className="mt-2.5 text-[12.5px] leading-relaxed text-[#6A5760] line-clamp-3">
-                        {post.excerpt}
-                      </p>
-                    </div>
+                return (
+                  <div
+                    key={post.slug}
+                    className="group relative rounded-xl bg-white border border-[#E8DCDD] overflow-hidden flex flex-col hover:border-[#5B2340]/50 hover:shadow-md transition-all"
+                  >
+                    <Link
+                      href={`/blog/${post.slug}`}
+                      className="flex flex-col flex-1"
+                    >
+                      <div className="relative h-[180px] w-full bg-[#FAF3F2] overflow-hidden">
+                        {isExternalOrData ? (
+                          <img
+                            src={post.image}
+                            alt={post.title}
+                            onError={(e) => {
+                              e.currentTarget.src =
+                                post.category === "HAIR"
+                                  ? "/images/offer-hair-prp.jpg"
+                                  : "/images/offer-facials.jpg";
+                            }}
+                            className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+                          />
+                        ) : (
+                          <Image
+                            src={post.image}
+                            alt={post.title}
+                            fill
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 300px"
+                            className="object-cover group-hover:scale-[1.03] transition-transform duration-500"
+                          />
+                        )}
+                      </div>
+
+                      <div className="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                          <div className="flex items-center justify-between gap-2">
+                            <p className="text-[10px] tracking-[0.16em] uppercase font-semibold text-[#7D3C5C]">
+                              {post.category}
+                            </p>
+                            {isCustom && (
+                              <span className="px-2 py-0.5 rounded-full bg-[#FAF3F2] border border-[#E5D3B8] text-[9px] tracking-[0.1em] uppercase font-semibold text-[#B5822A]">
+                                New
+                              </span>
+                            )}
+                          </div>
+                          <h3 className="mt-1.5 font-serif text-[18px] leading-snug text-[#331A28] group-hover:text-[#5B2340] transition-colors">
+                            {post.title}
+                          </h3>
+                          <p className="mt-2.5 text-[12.5px] leading-relaxed text-[#6A5760] line-clamp-3">
+                            {post.excerpt}
+                          </p>
+                        </div>
+                      </div>
+                    </Link>
+
+                    {isCustom && (
+                      <button
+                        type="button"
+                        onClick={() => deleteCustomBlog(post.slug)}
+                        aria-label={`Remove ${post.title}`}
+                        className="absolute top-2.5 right-2.5 z-10 rounded-full bg-white/90 hover:bg-white border border-[#E8DCDD] text-[#5B2340] text-[10px] font-semibold px-2.5 py-1 shadow-xs cursor-pointer transition-colors"
+                      >
+                        Remove
+                      </button>
+                    )}
                   </div>
-                </Link>
-              ))}
+                );
+              })}
             </div>
           </div>
 
@@ -133,8 +194,8 @@ export default function BlogCatalog() {
                 Private care, by appointment
               </h3>
               <p className="mt-2.5 text-[12px] leading-relaxed text-white/80">
-                Discreet consultations with Dr. M.M.A. Siddiqui (30+ yrs exp.)
-                at Liberty Plaza, Tolichowki. Every Tuesday Free Consultation.
+                Discreet consultations with our MD dermatologists at Liberty
+                Plaza, Tolichowki. Personalized skin &amp; hair plans.
               </p>
 
               <div className="mt-5 space-y-2.5">

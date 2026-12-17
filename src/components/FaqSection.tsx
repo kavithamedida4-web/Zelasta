@@ -11,17 +11,17 @@ const faqs: FaqItem[] = [
   {
     question: "Who leads consultations and treatments at Zelasta?",
     answer:
-      "All consultations and treatment protocols at Zelasta Skin and Hair Clinic are led by Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB), a senior dermatologist with 30+ years of clinical experience in skin, hair, and laser care.",
+      "All consultations and treatment protocols at Zelasta Skin and Hair Clinic are led by our senior MD dermatologists with extensive clinical experience in skin, hair, and laser care.",
   },
   {
-    question: "When is the Free Consultation available?",
+    question: "What clinic offers are currently available?",
     answer:
-      "We offer a Free Consultation at our Tolichowki, Hyderabad clinic (including Free Consultations every Tuesday). You can also avail 30% OFF on Skin services and 20% OFF on Hair services as a Limited Period Offer.",
+      "You can avail 30% OFF on Skin services and 20% OFF on Hair services as a Limited Period Offer at our Tolichowki, Hyderabad clinic, with transparent pricing shared during your consultation.",
   },
   {
     question: "What Hair & Skin treatments do you offer?",
     answer:
-      "Our Hair Clinic offers Hair Transplantation (starting ₹40,000), Laser Hair Removal, Exosomes, Alopecia care, GFC, PRP, QR678, and Hair Fillers. Our Skin Clinic covers Anti-Wrinkle, Dermal Fillers, Profhilo, Pigmentation & Melasma care, Pico & Carbon Laser, Acne & Scar protocols (MNRF, Subcision, Dermapen), and Hydra Facials.",
+      "Our Hair Clinic offers Hair Transplantation (with 20% OFF Hair Services), Laser Hair Removal, Exosomes, Alopecia care, GFC, PRP, QR678, and Hair Fillers. Our Skin Clinic covers Anti-Wrinkle, Dermal Fillers, Profhilo, Pigmentation & Melasma care, Pico & Carbon Laser, Acne & Scar protocols (MNRF, Subcision, Dermapen), and HydraFacials.",
   },
   {
     question: "Are your treatments suitable for both women and men?",
@@ -51,11 +51,11 @@ export default function FaqSection() {
       <div className="max-w-[980px] mx-auto px-5 sm:px-8 lg:px-12">
         {/* Centered Header */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <span className="inline-block px-4 py-1.5 rounded-full bg-[#EFE1E4] text-[#5B2340] text-[10.5px] tracking-[0.16em] uppercase font-semibold mb-4">
+          <span className="inline-block px-4 py-1.5 rounded-full bg-[#EFE1E4] border border-[#D4A446]/45 text-[#5B2340] text-[10.5px] tracking-[0.16em] uppercase font-semibold mb-4">
             FREQUENTLY ASKED QUESTIONS
           </span>
-          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
-            Common <span className="text-[#5B2340]">Questions</span>
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
+            Common <span className="text-[#B5822A]">Questions</span>
           </h2>
           <p className="mt-3 text-[13.5px] sm:text-[14px] text-[#6A5760] leading-relaxed">
             Clear answers about consultations, treatments, and visiting Zelasta
@@ -84,7 +84,7 @@ export default function FaqSection() {
                   <span
                     className={`w-8 h-8 rounded-full border flex items-center justify-center shrink-0 transition-colors ${
                       isOpen
-                        ? "bg-[#3B182B] text-white border-[#3B182B]"
+                        ? "bg-[#3B182B] text-[#F5C45E] border-[#D4A446]/60"
                         : "bg-[#FAF3F2] text-[#5B2340] border-[#E8DCDD]"
                     }`}
                   >

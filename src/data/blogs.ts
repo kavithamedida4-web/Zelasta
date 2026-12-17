@@ -22,7 +22,7 @@ export const blogPosts: BlogPost[] = [
     category: "SKIN",
     date: "12/04/2026",
     readTime: "4 min read",
-    author: "Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB)",
+    author: "Zelasta Dermatology Team (MBBS, MD, DDVL)",
     excerpt:
       "Why combining clarifying chemical peels with Fractional CO2 Laser delivers smoother, clearer skin without irritating sensitive Indian skin tones.",
     image: "/images/offer-brightening.jpg",
@@ -35,7 +35,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Fractional CO2 Laser & Customized Peels",
-        body: "At Zelasta Skin and Hair Clinic in Tolichowki, every acne scar plan is tailored by Dr. M.M.A. Siddiqui based on scar depth (ice-pick, boxcar, or rolling) and your skin tone, ensuring safe resurfacing and steady texture improvement.",
+        body: "At Zelasta Skin and Hair Clinic in Tolichowki, every acne scar plan is tailored by our dermatologists based on scar depth (ice-pick, boxcar, or rolling) and your skin tone, ensuring safe resurfacing and steady texture improvement.",
       },
     ],
   },
@@ -45,12 +45,12 @@ export const blogPosts: BlogPost[] = [
     category: "HAIR",
     date: "12/03/2026",
     readTime: "5 min read",
-    author: "Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB)",
+    author: "Zelasta Dermatology Team (MBBS, MD, DDVL)",
     excerpt:
       "A clear clinical comparison of Growth Factor Concentrate (GFC), Exosomes Hair, and QR678 protocols for thinning hair and pattern shedding.",
     image: "/images/offer-hair-prp.jpg",
     relatedTreatmentSlug: "gfc",
-    relatedTreatmentName: "GFC",
+    relatedTreatmentName: "Growth Factor Concentrate (GFC)",
     sections: [
       {
         heading: "How GFC Therapy Reactivates Hair Follicles",
@@ -64,20 +64,20 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "hydrafacial-vs-carbon-laser-pre-event-glow",
-    title: "Hydrafacial vs Carbon Laser: Choosing Your Pre-Event Glow",
+    title: "HydraFacial vs Carbon Laser: Choosing Your Pre-Event Glow",
     category: "SKIN",
     date: "12/02/2026",
     readTime: "3 min read",
-    author: "Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB)",
+    author: "Zelasta Dermatology Team (MBBS, MD, DDVL)",
     excerpt:
-      "Both treatments offer zero downtime—discover whether deep hydration with Hydrafacial or pore-tightening Carbon Laser suits your skin best.",
+      "Both treatments offer zero downtime—discover whether deep hydration with HydraFacial or pore-tightening Carbon Laser suits your skin best.",
     image: "/images/offer-facials.jpg",
     relatedTreatmentSlug: "hydra-facials-and-all",
-    relatedTreatmentName: "Hydra Facials and All",
+    relatedTreatmentName: "Hydra Facials",
     sections: [
       {
-        heading: "Pick Hydrafacial for Dehydrated or Sensitive Skin",
-        body: "Hydrafacial uses gentle vortex suction to clear congested pores while infusing hyaluronic acid and peptides—leaving skin plump, calm, and dewy immediately after a 45-minute session.",
+        heading: "Pick HydraFacial for Dehydrated or Sensitive Skin",
+        body: "HydraFacial uses gentle vortex suction to clear congested pores while infusing hyaluronic acid and peptides—leaving skin plump, calm, and dewy immediately after a 45-minute session.",
       },
       {
         heading: "Pick Carbon Laser for Oil Control & Enlarged Pores",
@@ -87,13 +87,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "qr678-and-hair-transplant-guide-hyderabad",
-    title: "Hair Transplant & QR678 Therapy: Complete Guide by Dr. Siddiqui",
+    title: "Hair Transplant & QR678 Therapy: Complete Clinical Guide",
     category: "HAIR",
     date: "11/28/2026",
     readTime: "6 min read",
-    author: "Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB)",
+    author: "Zelasta Dermatology Team (MBBS, MD, DDVL)",
     excerpt:
-      "When non-surgical therapies like QR678 are enough, and what to expect when planning a Hair Transplant starting at ₹40,000.",
+      "When non-surgical therapies like QR678 are enough, and what to expect when planning a Hair Transplant with 20% OFF Hair Services.",
     image: "/images/promo-haircare.jpg",
     relatedTreatmentSlug: "hair-transplantation",
     relatedTreatmentName: "Hair Transplantation",
@@ -104,17 +104,17 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Transparent Planning at Zelasta Tolichowki",
-        body: "With 30+ years of clinical dermatology experience, Dr. Siddiqui evaluates donor density and hairline symmetry first—and offers Free Consultations every Tuesday so you can plan with confidence.",
+        body: "Our dermatology specialists evaluate donor density and hairline symmetry first so you can plan your hair restoration with confidence.",
       },
     ],
   },
   {
     slug: "hifu-and-threadlift-non-surgical-facelift",
-    title: "HIFU & Threadlift: Non-Surgical Jawline & Skin Tightening",
+    title: "HIFU & Thread Lift: Non-Surgical Jawline & Skin Tightening",
     category: "SKIN",
     date: "11/22/2026",
     readTime: "4 min read",
-    author: "Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB)",
+    author: "Zelasta Dermatology Team (MBBS, MD, DDVL)",
     excerpt:
       "How focused ultrasound (HIFU) and absorbable threads lift sagging contours and define the jawline without surgery.",
     image: "/images/zelasta-laser-hero-desktop.jpg",
@@ -126,8 +126,8 @@ export const blogPosts: BlogPost[] = [
         body: "HIFU targets the foundational SMAS layer beneath the skin to stimulate fresh collagen, tightening cheeks, brows, and the lower jawline naturally over 6 to 12 weeks.",
       },
       {
-        heading: "Combining Double Chin Reduction & Threadlift",
-        body: "For patients seeking sharper lower-face definition, Dr. Siddiqui often pairs HIFU or Double Chin Reduction with subtle absorbable threads for balanced, natural results.",
+        heading: "Combining Double Chin Reduction & Thread Lift",
+        body: "For patients seeking sharper lower-face definition, our dermatologists often pair HIFU or Double Chin Reduction with subtle absorbable threads for balanced, natural results.",
       },
     ],
   },
@@ -137,7 +137,7 @@ export const blogPosts: BlogPost[] = [
     category: "SKIN",
     date: "11/18/2026",
     readTime: "4 min read",
-    author: "Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB)",
+    author: "Zelasta Dermatology Team (MBBS, MD, DDVL)",
     excerpt:
       "Why doctor-monitored antioxidant drips and customized medical peels fade stubborn tan and dullness safely.",
     image: "/images/promo-skincare.jpg",
@@ -160,7 +160,7 @@ export const blogPosts: BlogPost[] = [
     category: "HAIR",
     date: "11/12/2026",
     readTime: "3 min read",
-    author: "Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB)",
+    author: "Zelasta Dermatology Team (MBBS, MD, DDVL)",
     excerpt:
       "Why treating scalp inflammation and buildup with Anti-Dandruff Therapy is the essential first step before hair regrowth.",
     image: "/images/offer-hair-prp.jpg",
@@ -173,7 +173,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Building Your Hair Care Plan",
-        body: "Visit Zelasta Skin and Hair Clinic in Tolichowki any Tuesday for a Free Consultation to pair Anti-Dandruff Therapy with Hair Growth Basic or GFC.",
+        body: "Visit Zelasta Skin and Hair Clinic in Tolichowki for a personalized consultation to pair Anti-Dandruff Therapy with Hair Growth Basic or GFC.",
       },
     ],
   },

@@ -2,7 +2,7 @@ const credentials = [
   {
     title: "M.D. Dermatologists",
     description:
-      "Every treatment led by Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB).",
+      "Every treatment led by qualified dermatologists (MBBS, DDVL, DNB).",
     icon: (
       <svg
         className="w-5 h-5"
@@ -96,7 +96,7 @@ const credentials = [
   {
     title: "30+ years experience",
     description:
-      "Trusted Skin & Hair care in Tolichowki with Free Tuesday Consults.",
+      "Trusted Skin, Hair & Laser care in Tolichowki, Hyderabad.",
     icon: (
       <svg
         className="w-5 h-5"
@@ -126,9 +126,9 @@ export default function CredentialsSection() {
             </span>
             <span className="w-12 h-[1px] bg-[#E8DCDD]" />
           </div>
-          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+          <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
             Why clients trust{" "}
-            <span className="text-[#5B2340]">Zelasta</span>
+            <span className="text-[#B5822A]">Zelasta</span>
           </h2>
         </div>
 

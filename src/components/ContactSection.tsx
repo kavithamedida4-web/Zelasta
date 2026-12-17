@@ -25,9 +25,7 @@ export default function ContactSection({
   const [selectedTreatment, setSelectedTreatment] = useState(
     treatmentName ?? ""
   );
-  const [preferredDay, setPreferredDay] = useState(
-    "Tuesday (Free Consultation)"
-  );
+  const [preferredDay, setPreferredDay] = useState("Tolichowki — Weekday");
   const [showNotes, setShowNotes] = useState(false);
   const [notes, setNotes] = useState("");
   const [submitted, setSubmitted] = useState(false);
@@ -80,14 +78,22 @@ export default function ContactSection({
           <p className="text-[10.5px] tracking-[0.22em] uppercase text-[#5B2340] font-semibold">
             VISIT OR BOOK ONLINE
           </p>
-          <h2 className="mt-2 font-serif text-[34px] sm:text-[44px] leading-[1.15] font-normal text-[#331A28]">
-            {treatmentName
-              ? `Ready to start ${treatmentName}?`
-              : "Visit Zelasta or Book Your Slot"}
+          <h2 className="mt-2 font-serif text-[34px] sm:text-[44px] leading-[1.15] font-normal text-[#3B182B]">
+            {treatmentName ? (
+              <>
+                Ready to start{" "}
+                <span className="text-[#B5822A]">{treatmentName}</span>?
+              </>
+            ) : (
+              <>
+                Visit Zelasta or{" "}
+                <span className="text-[#B5822A]">Book Your Slot</span>
+              </>
+            )}
           </h2>
           <p className="mt-3 text-[13.5px] sm:text-[14.5px] leading-relaxed text-[#6A5760]">
-            Meet Dr. M.M.A. Siddiqui (30+ yrs experience) at Liberty Plaza,
-            Tolichowki, or request a callback within minutes.
+            Meet our dermatology specialists at Liberty Plaza, Tolichowki, or
+            request a callback within minutes.
           </p>
         </div>
 
@@ -265,14 +271,14 @@ export default function ContactSection({
                       onChange={(e) => setPreferredDay(e.target.value)}
                       className="w-full rounded-lg border border-[#E8DCDD] focus:border-[#5B2340] px-3 py-2.5 text-[13px] text-[#331A28] outline-none bg-white"
                     >
-                      <option value="Tuesday (Free Consultation)">
-                        Tuesday (Free Consult)
-                      </option>
                       <option value="Tolichowki — Weekday">
                         Tolichowki — Weekday
                       </option>
                       <option value="Tolichowki — Weekend">
                         Tolichowki — Weekend
+                      </option>
+                      <option value="Video Consultation">
+                        Video Consultation
                       </option>
                     </select>
                   </div>
@@ -307,7 +313,7 @@ export default function ContactSection({
                   </p>
 
                   <p className="text-[10px] leading-relaxed text-[#7A636E]">
-                    By submitting, I authorise Zelasta Skin and Hair Clinic to
+                    By submitting, I authorize Zelasta Skin and Hair Clinic to
                     call, SMS, or WhatsApp me about my enquiry.
                   </p>
                 </form>

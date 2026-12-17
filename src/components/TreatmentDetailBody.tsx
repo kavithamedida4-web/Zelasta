@@ -12,7 +12,7 @@ const sectionTabs = [
   { id: "suitability", label: "Is it for you?" },
   { id: "safety", label: "Safety" },
   { id: "reviews", label: "Testimonials" },
-  { id: "faqs", label: "FAQ's" },
+  { id: "faqs", label: "FAQs" },
 ];
 
 export default function TreatmentDetailBody({
@@ -29,7 +29,7 @@ export default function TreatmentDetailBody({
   const faqs = [
     {
       q: `Does ${treatment.name} hurt?`,
-      a: `Most clients find ${treatment.name} very comfortable (${treatment.comfort}). Dr. M.M.A. Siddiqui and our medical team calibrate settings to your comfort level and apply topical numbing whenever needed.`,
+      a: `Most clients find ${treatment.name} very comfortable (${treatment.comfort}). Our dermatology team calibrates settings to your comfort level and applies topical numbing whenever needed.`,
     },
     {
       q: `How long does a ${treatment.name} session take?`,
@@ -37,7 +37,7 @@ export default function TreatmentDetailBody({
     },
     {
       q: `How many sessions of ${treatment.name} will I need?`,
-      a: `Session counts depend on your skin or hair baseline. During your consultation (free every Tuesday), Dr. Siddiqui maps out a personalized plan with clear expectations.`,
+      a: `Session counts depend on your skin or hair baseline. During your consultation, our dermatologist maps out a personalized plan with clear expectations.`,
     },
     {
       q: `Is ${treatment.name} safe for Indian skin and hair types?`,
@@ -53,7 +53,7 @@ export default function TreatmentDetailBody({
     {
       num: 1,
       title: "Doctor Assessment",
-      desc: `Skin or scalp evaluation by Dr. M.M.A. Siddiqui to customize your ${treatment.name} plan.`,
+      desc: `Skin or scalp evaluation by our dermatologist to customize your ${treatment.name} plan.`,
     },
     {
       num: 2,
@@ -162,9 +162,9 @@ export default function TreatmentDetailBody({
                 <span className="inline-block px-3.5 py-1 rounded-full bg-[#EFE1E4] text-[#5B2340] text-[10px] tracking-[0.18em] uppercase font-semibold">
                   OVERVIEW
                 </span>
-                <h2 className="mt-3 font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+                <h2 className="mt-3 font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
                   What is{" "}
-                  <span className="text-[#5B2340]">
+                  <span className="text-[#B5822A]">
                     {treatment.name}
                   </span>
                   ?
@@ -197,7 +197,7 @@ export default function TreatmentDetailBody({
                     {discountLabel} {treatment.category} Services
                   </span>
                   <span className="text-[#D9C5C8]">&bull;</span>
-                  <span>Free Consultation</span>
+                  <span>Doctor-Led Consultation</span>
                 </div>
               </div>
             </div>
@@ -226,11 +226,11 @@ export default function TreatmentDetailBody({
                 {treatment.category === "Hair"
                   ? "Hair Care"
                   : "Skin & Laser"}{" "}
-                services at Zelasta Clinic, Tolichowki &bull; Every Tuesday{" "}
+                services at Zelasta Clinic, Tolichowki &bull;{" "}
                 <span className="font-semibold text-white">
-                  Free Consultation
+                  Doctor-Supervised Care
                 </span>{" "}
-                with Dr. M.M.A. Siddiqui (30+ Yrs Exp).
+                with our Dermatology Team.
               </p>
             </div>
 
@@ -270,9 +270,9 @@ export default function TreatmentDetailBody({
               </span>
               <span className="w-12 h-[1px] bg-[#E8DCDD]" />
             </div>
-            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
               Benefits of{" "}
-              <span className="text-[#5B2340]">{treatment.name}</span>
+              <span className="text-[#B5822A]">{treatment.name}</span>
             </h2>
           </div>
 
@@ -400,13 +400,13 @@ export default function TreatmentDetailBody({
               <span className="w-12 h-[1px] bg-[#E8DCDD]" />
             </div>
 
-            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
               Who{" "}
-              <span className="text-[#5B2340]">{treatment.name}</span>{" "}
+              <span className="text-[#B5822A]">{treatment.name}</span>{" "}
               suits
             </h2>
             <p className="mt-2.5 text-[13.5px] sm:text-[14px] text-[#6A5760] leading-relaxed">
-              Dr. M.M.A. Siddiqui confirms suitability during your consultation
+              Our dermatologist confirms suitability during your consultation
               after reviewing your skin or scalp history.
             </p>
           </div>
@@ -583,9 +583,9 @@ export default function TreatmentDetailBody({
               <span className="w-12 h-[1px] bg-[#D8C3C7]" />
             </div>
 
-            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
               {treatment.name}:
-              <span className="block text-[#5B2340]">
+              <span className="block text-[#B5822A]">
                 side effects and recovery
               </span>
             </h2>
@@ -723,7 +723,7 @@ export default function TreatmentDetailBody({
                 },
                 {
                   time: "Week 2+",
-                  note: "Follow-up check with Dr. Siddiqui if scheduled.",
+                  note: "Follow-up check with our dermatologist if scheduled.",
                   badge: "2+",
                 },
               ].map((step) => (
@@ -797,9 +797,9 @@ export default function TreatmentDetailBody({
               <span className="w-12 h-[1px] bg-[#E8DCDD]" />
             </div>
 
-            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
               Frequently asked questions on{" "}
-              <span className="text-[#5B2340]">{treatment.name}</span>
+              <span className="text-[#B5822A]">{treatment.name}</span>
             </h2>
           </div>
 

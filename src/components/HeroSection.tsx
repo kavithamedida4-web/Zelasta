@@ -22,7 +22,7 @@ const slides: HeroSlide[] = [
     titleTop: "Expert Care.",
     titleHighlight: "Confident You.",
     subtitle:
-      "Personalised skin & hair care for women & men by Dr. M.M.A. Siddiqui (30+ years experience).",
+      "Personalized skin & hair care for women & men by experienced MD dermatologists.",
     ctaLabel: "BOOK CONSULTATION",
     ctaHref: "#book",
     desktopImage: "/images/veloura-facial-hero.jpg",
@@ -34,7 +34,7 @@ const slides: HeroSlide[] = [
     titleTop: "Healthy Roots.",
     titleHighlight: "Fuller Hair.",
     subtitle:
-      "Hair Transplantation, Laser Hair Removal, Exosomes, GFC, PRP & QR678 by Dr. M.M.A. Siddiqui.",
+      "Hair Transplantation, Laser Hair Removal, Exosomes, GFC, PRP & QR678 by our dermatology specialists.",
     ctaLabel: "EXPLORE HAIR CARE",
     ctaHref: "/treatments/hair-transplantation",
     desktopImage: "/images/zelasta-hair-hero-desktop.jpg",
@@ -46,7 +46,7 @@ const slides: HeroSlide[] = [
     titleTop: "Clearer Tone.",
     titleHighlight: "Lasting Radiance.",
     subtitle:
-      "Pico Laser, Carbon Laser, Laser Toning & Melasma care tailored for Indian skin by Dr. M.M.A. Siddiqui.",
+      "Pico Laser, Carbon Laser, Laser Toning & Melasma care tailored for Indian skin by our laser dermatologists.",
     ctaLabel: "EXPLORE LASER CARE",
     ctaHref: "/treatments/pico-laser",
     desktopImage: "/images/zelasta-laser-hero-desktop.jpg",
@@ -130,9 +130,9 @@ export default function HeroSection() {
       {/* Left-Aligned Hero Content */}
       <div className="relative z-20 max-w-[1380px] w-full mx-auto px-5 sm:px-8 lg:px-16 pt-12 pb-20 sm:py-20">
         <div className="max-w-[58%] sm:max-w-[500px]">
-          <h1 className="font-serif text-[30px] sm:text-[48px] lg:text-[58px] leading-[1.08] tracking-[-0.015em] text-[#2A111F] font-semibold">
+          <h1 className="font-serif text-[30px] sm:text-[48px] lg:text-[58px] leading-[1.08] tracking-[-0.015em] text-[#3B182B] font-semibold">
             {currentSlide.titleTop}
-            <span className="block text-[#5B2340] mt-1 font-medium">
+            <span className="block text-[#B5822A] mt-1 font-medium">
               {currentSlide.titleHighlight}
             </span>
           </h1>
@@ -144,7 +144,7 @@ export default function HeroSection() {
           <div className="mt-5 sm:mt-7">
             <Link
               href={currentSlide.ctaHref}
-              className="inline-flex items-center justify-center bg-[#5B2340] hover:bg-[#491b33] text-white text-[10px] sm:text-[11px] tracking-[0.12em] uppercase font-semibold px-5 sm:px-7 py-3 sm:py-3.5 rounded-full shadow-[0_8px_22px_rgba(91,35,64,0.22)] transition-all whitespace-nowrap"
+              className="inline-flex items-center justify-center bg-[#5B2340] hover:bg-[#491b33] border border-[#D4A446]/65 text-white text-[10px] sm:text-[11px] tracking-[0.12em] uppercase font-semibold px-5 sm:px-7 py-3 sm:py-3.5 rounded-full shadow-[0_8px_22px_rgba(91,35,64,0.22)] transition-all whitespace-nowrap"
             >
               {currentSlide.ctaLabel}
             </Link>
@@ -164,8 +164,8 @@ export default function HeroSection() {
               onClick={() => setActiveIndex(idx)}
               className={`h-2.5 rounded-full transition-all cursor-pointer ${
                 isActive
-                  ? "w-6 bg-[#5B2340]"
-                  : "w-2.5 bg-[#5B2340]/30 hover:bg-[#5B2340]/60"
+                  ? "w-6 bg-[#C8963E]"
+                  : "w-2.5 bg-[#5B2340]/30 hover:bg-[#C8963E]/60"
               }`}
             />
           );

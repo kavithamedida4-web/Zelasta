@@ -2,11 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 
 const highlights = [
-  "Dr. M.M.A. Siddiqui (MBBS, DDVL, DNB)",
-  "30+ years dermatology experience",
+  "M.D. (Dermatology, Venereology & Leprosy)",
+  "KNRUHS & Deccan College of Medical Sciences",
   "GFC, Exosomes, QR678 & Hair Transplant",
-  "Hydrafacial, HIFU, CO2 & Carbon Laser",
-  "Every Tuesday Free Consultation",
+  "HydraFacial, HIFU, CO2 & Carbon Laser",
+  "Transparent Pricing & Guided Aftercare",
   "30% OFF Skin & 20% OFF Hair Services (Limited Offer)",
 ];
 
@@ -74,25 +74,28 @@ export default function WhyChooseSection() {
 
           {/* Right Column: The Zelasta Standard & Checklist */}
           <div className="lg:col-span-6">
-            <p className="text-[11px] tracking-[0.22em] uppercase text-[#7A636E] font-medium mb-2">
+            <p className="text-[11px] tracking-[0.22em] uppercase text-[#B5822A] font-semibold mb-2">
               THE ZELASTA STANDARD
             </p>
 
-            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#331A28] font-normal">
+            <h2 className="font-serif text-[34px] sm:text-[44px] leading-[1.15] text-[#3B182B] font-normal">
               Why choose{" "}
-              <span className="text-[#5B2340]">Zelasta</span>
+              <span className="text-[#B5822A]">Zelasta</span>
             </h2>
 
             <p className="mt-3 text-[14px] text-[#6A5760] leading-relaxed max-w-lg">
-              Personalised skin &amp; hair care for women and men at Liberty
-              Plaza, Tolichowki, Hyderabad.
+              Personalized skin &amp; hair care for women and men led by{" "}
+              <span className="font-semibold text-[#3B182B]">
+                Dr. Moaz Mirza Moazam Baig, M.D. (D.V.L.)
+              </span>{" "}
+              at Liberty Plaza, Tolichowki, Hyderabad.
             </p>
 
             {/* 2-Column Boxless Checklist */}
             <ul className="mt-7 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
               {highlights.map((item) => (
                 <li key={item} className="flex items-start gap-3">
-                  <span className="mt-0.5 w-5 h-5 rounded-full bg-[#5B2340] text-white flex items-center justify-center shrink-0">
+                  <span className="mt-0.5 w-5 h-5 rounded-full bg-[#5B2340] border border-[#D4A446]/50 text-[#F5C45E] flex items-center justify-center shrink-0">
                     <svg
                       className="w-3 h-3"
                       viewBox="0 0 24 24"
@@ -125,7 +128,7 @@ export default function WhyChooseSection() {
                 href="tel:+919177787141"
                 className="inline-flex items-center gap-3 group"
               >
-                <span className="w-10 h-10 rounded-full border border-[#D9C5C8] group-hover:border-[#5B2340] flex items-center justify-center text-[#5B2340] transition-colors">
+                <span className="w-10 h-10 rounded-full border border-[#D4A446]/65 group-hover:border-[#B5822A] flex items-center justify-center text-[#B5822A] transition-colors">
                   <svg
                     className="w-4 h-4"
                     viewBox="0 0 24 24"

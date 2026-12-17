@@ -12,8 +12,8 @@ export default function ClinicMapSection() {
               <p className="text-[11px] tracking-[0.22em] uppercase text-[#7A636E] font-medium mb-2">
                 VISIT OUR CLINIC
               </p>
-              <h2 className="font-serif text-[30px] sm:text-[34px] leading-tight text-[#331A28] font-normal">
-                Find <span className="text-[#5B2340]">Zelasta</span> in
+              <h2 className="font-serif text-[30px] sm:text-[34px] leading-tight text-[#3B182B] font-normal">
+                Find <span className="text-[#B5822A]">Zelasta</span> in
                 Hyderabad
               </h2>
 
@@ -43,10 +43,10 @@ export default function ClinicMapSection() {
 
                 <div>
                   <p className="text-[10.5px] tracking-[0.16em] uppercase text-[#7D3C5C] font-semibold mb-1">
-                    SPECIAL OFFER
+                    CLINIC OFFERS
                   </p>
                   <p className="inline-block px-3 py-1 rounded-full bg-[#FAF3F2] border border-[#E8DCDD] text-[#5B2340] text-[11.5px] font-semibold">
-                    Every Tuesday: Free Consultation
+                    30% OFF Skin &bull; 20% OFF Hair
                   </p>
                 </div>
               </div>
